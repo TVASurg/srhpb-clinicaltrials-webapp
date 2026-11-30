@@ -972,7 +972,7 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI- Dr. Laura Dawson, email- Laura.Dawson@uhn.ca\nCRC- Priya Sriskandarajah, email- Priya.Sriskandarajah@uhn.ca",
       "NCT number": "NCT07594691",
-      "Study status": "active",
+      "Study status": "Active",
       "Schema image": null,
       "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
@@ -1354,7 +1354,7 @@
       "NCT number": "NCT07756281",
       "Study status": "Active",
       "Schema image": "NCT07756281.png",
-      "Add to the PDF Community List (Yes/No)?": "No",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "1L maintenance, 2L, or 3L for PDAC or pancreatic acinar carcinoma who have previously received FOLFIRINOX or cisplatin/gemcitabine (unless ineligible/intolerant).\n\nAt least two participants enrolled in each dose escalation cohort must have an activating KRAS mutation and a known or suspected pathogenic deleterious germline or somatic mutation in BRCA1, BRCA2, PALB2, RAD51C, RAD51D, or BARD1, identified by local assay. Participants without a specific HRR-related mutation must have a documented activating KRAS mutation to be eligible.",
       "PI contact (for PDF)": "erica.tsang@uhn.ca"
     }
@@ -1501,8 +1501,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nDr. Jennifer Knox\nJennifer.Knox@uhn.ca\n416-946-2000 x 5131\n\nStudy Nurse:\nMary (Lan) Wei\nMarylan.Wei@uhn.ca\n\nStudy Data Coordinator:\nMorteza Azhdarzadeh\nMorteza.Azhdarzadeh@uhn.ca",
       "NCT number": "NCT07644559",
+      "Study Status": null,
       "Schema image": "NCT07644559.png",
-      "Add to the PDF Community List (Yes/No)?": "Yes"
+      "Add to the PDF Community List (Yes/No)?": "Yes",
+      "Key criteria (for PDF)": "KRAS G12D mutation.\n\nTreatment-naïve or received no more than 1 cycle of standard systemic therapy for metastatic disease.",
+      "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     }
   ],
   "Closed": [
@@ -1519,7 +1522,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nCoordinator:\nOchir Gansukh\n416-946-4501 ext. 4551\nochir.gansukh@uhn.ca ",
       "NCT number": "NCT06608927",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "PDAC",
@@ -1534,7 +1541,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nCoordinators:\nRachel Ding: \nrachel.ding@uhn.ca\n437-990-4238\n\nDorian Facey: \ndorian.facey@uhn.ca\n437-779-7757",
       "NCT number": "NCT05927298",
-      "Schema image": "NCT05927298.png"
+      "Study Status": null,
+      "Schema Image": "NCT05927298.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "PDAC",
@@ -1549,7 +1560,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nCoordinators:\nRachel Ding: \nrachel.ding@uhn.ca\n437-990-4238\n\nDorian Facey: \ndorian.facey@uhn.ca\n437-779-7757",
       "NCT number": "NCT05927298",
-      "Schema image": "NCT05927298.png"
+      "Study Status": null,
+      "Schema Image": "NCT05927298.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "PDAC",
@@ -1564,7 +1579,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Coordinators:\nRachel Ding: \nrachel.ding@uhn.ca\n437-990-4238\n\nDorian Facey: \ndorian.facey@uhn.ca\n437-779-7757",
       "NCT number": null,
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "CCA",
@@ -1579,7 +1598,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nArndt Vogel\narndt.vogel@uhn.ca\nPrimary CRC:\nStephen Lam\nstephen.lam@uhn.ca",
       "NCT number": "NCT06777316",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "CCA",
@@ -1594,7 +1617,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nArndt Vogel\narndt.vogel@uhn.ca",
       "NCT number": "NCT05876754",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "PDAC",
@@ -1609,7 +1636,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nCoordinator:\nDowon Choi\nDowon.Choi@uhn.ca\nPhone: 416-946-4501 x 4713",
       "NCT number": "NCT06783140",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "PDAC",
@@ -1624,7 +1655,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nCoordinators:\nOchir Gansukh\n416-946-4501 ext. 4551\nochir.gansukh@uhn.ca \n\nMaggie Hildebrand \nMaggie.Hildebrand@uhn.ca",
       "NCT number": "NCT06360354",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "HCC",
@@ -1639,7 +1674,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI: \nDr. Erica Tsang\nerica.tsang@uhn.ca\n416-946-4501 ext. 4853\n\nCoordinator: \nMary Wei",
       "NCT number": "NCT06679985",
-      "Schema image": "NCT06679985.png"
+      "Study Status": null,
+      "Schema Image": "NCT06679985.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "PDAC",
@@ -1654,7 +1693,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nElena Elimova\nelena.elimova@uhn.ca\n\nNurse: \nDowon Choi/Sarah Eng\n\nCDC: \nDivakar Harihar Kanpure",
       "NCT number": "NCT04421820",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "GE",
@@ -1669,7 +1712,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nElena Elimova\nelena.elimova@uhn.ca",
       "NCT number": "NCT06346392",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": "NCT06346392.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "CCA",
@@ -1684,7 +1731,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nElena Elimova\nelena.elimova@uhn.ca",
       "NCT number": "NCT06219941",
-      "Schema image": "Not Recruiting"
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Claudin 18.2+ \nNo prior exposure to CLDN18.2 targeted agents.",
+      "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
       "Organ group": "CRC",
@@ -1699,7 +1750,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
       "NCT number": "NCT05855200",
-      "Schema image": "NCT05855200.png"
+      "Study Status": null,
+      "Schema Image": "NCT05855200.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Untreated resectable CRC.\nMSI-H/dMMR.",
+      "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
       "Organ group": "PDAC",
@@ -1714,7 +1769,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nJennifer Knox\njennifer.knox@uhn.ca\n416-946-2000 x 5131\n\nCoordinator:\nNicole De Pinto\nNicole.DePinto@unityhealth.to\n416-946-4501 ext. 3132",
       "NCT number": "NCT04890613",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "BRCA2/PALB2. ",
+      "PI contact (for PDF)": "jennifer.knox@uhn.ca "
     },
     {
       "Organ group": "PDAC",
@@ -1729,7 +1788,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nJennifer Knox\njennifer.knox@uhn.ca\n416-946-2000 x 5131\n\nCoordinator:\nGuillaume Cheung\nguillaume.cheung@uhn.ca\nTel: 416-946-4501 ext. 4727",
       "NCT number": "NCT05968326",
-      "Schema image": "Not Recruiting"
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Fresh tissue collection-prescreening. \nT1-T3, N0-N2, and M0 ",
+      "PI contact (for PDF)": "jennifer.knox@uhn.ca "
     },
     {
       "Organ group": "PDAC",
@@ -1744,7 +1807,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nDr. Jennifer Knox\njennifer.knox@uhn.ca\n416-946-2000 x 5131\n\nStudy Coordinator:\nSerena (Ching) Kao",
       "NCT number": "NCT07076121",
-      "Schema image": "Not Recruiting"
+      "Study Status": null,
+      "Schema Image": "NCT07076121.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "MTAP deletion\nMay receive up to 1 cycle of nab-p/gem in the metastatic setting but must not have progressed or required discontinuation due to toxicity.",
+      "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
     {
       "Organ group": "CCA",
@@ -1759,7 +1826,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nJennifer Knox\njennifer.knox@uhn.ca\n416-946-2000 x 5131",
       "NCT number": "NCT06109779",
-      "Schema image": "Not Recruiting"
+      "Study Status": null,
+      "Schema Image": "NCT06109779.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "R0/R1 resection, within 12 weeks. No ampullary/NET.",
+      "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
     {
       "Organ group": "CCA",
@@ -1774,7 +1845,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nArndt Vogel\narndt.vogel@uhn.ca",
       "NCT number": "NCT05727176",
-      "Schema image": "Not Recruiting"
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "FGFR2 fusion or rearrangement\nno prior anti-FGFR therapy.",
+      "PI contact (for PDF)": "arndt.vogel@uhn.ca"
     },
     {
       "Organ group": "GE",
@@ -1789,7 +1864,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nLucy Ma\nlucy.ma@uhn.ca",
       "NCT number": "NCT06864169",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     },
     {
       "Organ group": "CCA",
@@ -1804,7 +1883,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nArndt Vogel\narndt.vogel@uhn.ca\nTrial Nurse:\nSerena (Ching) Kao\nChing.Kao@uhn.ca\n",
       "NCT number": "NCT06501625",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "IDH-1 mutated\nTreatment with up to one cycle of durvalumab plus gemcitabine/cisplatin is permitted.",
+      "PI contact (for PDF)": "arndt.vogel@uhn.ca "
     },
     {
       "Organ group": "PDAC",
@@ -1819,7 +1902,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nCoordinator:\nNicole De Pinto\nNicole.DePinto@unityhealth.to\n416-946-4501 ext. 3132",
       "NCT number": "NCT05411094",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Unresectable PDAC on 1L. chemotherapy > 16 weeks without progression. ",
+      "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
     {
       "Organ group": "PDAC",
@@ -1834,7 +1921,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nErica Tsang \nErica.tsang@uhn.ca\n\nStudy Nurse:\nMary (Lan) Wei\nmarylan.wei@uhn.ca\nPager: 416-715-0289\nPhone: 416-946-4501 ext. 3048\n\nCoordinators:\nRachel Ding: \nrachel.ding@uhn.ca\n437-990-4238\n\nDorian Facey: \ndorian.facey@uhn.ca\n437-779-7757",
       "NCT number": "NCT06060405",
-      "Schema image": "NCT06060405.png"
+      "Study Status": null,
+      "Schema Image": "NCT06060405.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Resectable pancreatic cancer by NCCN criteria. \nCA 19-9 < 300.",
+      "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
     {
       "Organ group": "GE",
@@ -1849,7 +1940,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca",
       "NCT number": "NCT04379596",
-      "Schema image": null
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Her-2 1+ or 2+/ISH neg\nILD/Pneumonitis excluded.",
+      "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
     {
       "Organ group": "HCC",
@@ -1864,7 +1959,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nAnand Ghanekar\nanand.ghanekar@uhn.ca\n\nStudy Nurses:\n\nElaine Lung (Primary)\nelaine.lung@uhn.ca\n\nMary Lan Wei\nmarylan.wei@uhn.ca\n\nGuillaume Cheung\nguillaume.cheung@uhn.ca\n\nStudy Coordinators:\n\nShiva Babakhani\nShiva.Babakhani@uhn.ca\n\nGiselle Caballero\ngiselle.caballero@uhn.ca",
       "NCT number": "NCT05440864",
-      "Schema image": "NCT05440864.png"
+      "Study Status": null,
+      "Schema Image": "NCT05440864.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Resectable HCC. ",
+      "PI contact (for PDF)": "anand.ghanekar@uhn.ca"
     },
     {
       "Organ group": "CRC",
@@ -1879,7 +1978,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
       "NCT number": "NCT06662786",
-      "Schema image": "Not recruiting"
+      "Study Status": null,
+      "Schema Image": "NCT06662786.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Unresectable left-sided \nKRAS/NRA/BRAF WT.\n>12 months from completion adjuvant therapy to recurrence.",
+      "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
       "Organ group": "CRC",
@@ -1894,7 +1997,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
       "NCT number": "NCT05355701",
-      "Schema image": "Not recruiting"
+      "Study Status": null,
+      "Schema Image": "NCT05355701.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "BRAF \nDisease progressed during/following last prior treatment and no satisfactory alternative treatment options.",
+      "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
     {
       "Organ group": "CRC",
@@ -1909,7 +2016,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nSanz Enrique\nenrique.sanzgarcia@uhn.ca",
       "NCT number": "NCT07152821",
-      "Schema image": "Not recruiting"
+      "Study Status": null,
+      "Schema Image": "NCT07152821.png",
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "Not dMMR or MSI-H.\nProgressed on all available therapies.",
+      "PI contact (for PDF)": "enrique.sanzgarcia@uhn.ca"
     },
     {
       "Organ group": "CRC",
@@ -1924,7 +2035,11 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
       "NCT number": "NCT06898450",
-      "Schema image": "Not recruiting"
+      "Study Status": null,
+      "Schema Image": null,
+      "Add to the PDF Community List (Yes/No)?": null,
+      "Key criteria (for PDF)": "MSI-H/dMMR refractory to SOC.",
+      "PI contact (for PDF)": "eric.chen@uhn.ca "
     }
   ],
   "Dropdown Menus": [
@@ -3518,6 +3633,11 @@
         "Trial Name": "SNV1521-102",
         "change": "modified",
         "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "SNV1521-102",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
       }
     ],
     "HCC": [
@@ -5209,6 +5329,11 @@
         "Trial Name": "INEX RT P",
         "change": "modified",
         "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
       }
     ],
     "Preactivation": [
@@ -5286,6 +5411,11 @@
         "Trial Name": "VS-7375 (TARGET-D 201) - Part C",
         "change": "modified",
         "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "VS-7375 (TARGET-D 201) - Part C",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
       }
     ],
     "Closed": [
@@ -5788,6 +5918,146 @@
         "Trial Name": "Phase 1 of NDI-219216 in Patients with Advanced Solid Tumors with MSI-H/dMMR",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "CHS-388-202 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Prosper-PANC Cohort 1\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Prosper-PANC Cohort 2\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "NUANCE\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "CGT4859 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "ProvIHDe",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Platinum-Can\n\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "20230223 (AMG193) - MTAP Deletion\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "CHS-388-202",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "BOLD-100-001\n\n \n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Clarity-Gastric01 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "CLARITY-PanTumour01",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "GSK219606 (AZUR2)",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "OZM-114\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "GO44479/ROCHE (Vaccine Study)\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "CA240-0030",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Rilvegostomig+cape as adjuvant after resection of BTC (Artemide-Biliary)",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "FOENIX-CCA4 \nTAS-120-205",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "REJOICE-GI01",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "S095031-210",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "NASC-009/NCI 10464\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "DORA (WOO)",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "DESTINY-Gastric03",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "NEOTOMA",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "61186372COR3001 (ORIGAMI-2)",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "C4761001 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "CO.33 (BATTMAN)",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Phase 1 of NDI-219216 in Patients with Advanced Solid Tumors with MSI-H/dMMR",
+        "change": "modified",
+        "timestamp": "2026-11-30T13:55:59"
       }
     ],
     "CRC": [
