@@ -243,23 +243,39 @@
   ],
   "GE": [
     {
-      "Disease Setting": "Prior to any systemic treatment ",
+      "Disease Setting": "Locally Advanced",
       "Trial Name": "MOCHA",
       "Full title": "Molecular characteristics of gastroesophageal adenocarcinoma ",
       "Additional notes": "Prospective collection of clinical data, bloods, stool, and tissue ",
       "Tissue Requirements": "Baseline fresh tissue biopsy ",
       "Biomarker/unselected": null,
-      "Trial Intervention/Arms": "Arm 1: localized and resectable gastroesophageal adenocarcinoma \nArm 2: metastatic/unresectable gastroesophageal adenocarcinoma",
-      "Eligibility ": "Chemotherapy-naive patients \nArm 1: \nLocalized GE amenable to curative intent therapy with surgery as standard of care, either with or without induction chemotherapy or chemo radiotherapy\nArm 2: \nMinimum of 3 x 18G good quality tumour cores at biopsy\nMust have a measurable lesion by RECIST 1.1\nPatients plan to undergo systemic treatment with platinum-based chemotherapy ",
-      "Contacts": "Site PI:\nJonathan Yeung (Arm 1)\n\nElena Elimova\nelena.elimova@uhn.ca (Arm 2)",
+      "Trial Intervention/Arms": "Arm 1: localized and resectable gastroesophageal adenocarcinoma ",
+      "Eligibility ": "\"Chemotherapy-naive patients \nArm 1: \nLocalized GE amenable to curative intent therapy with surgery as standard of care, either with or without induction chemotherapy or chemo radiotherapy\"",
+      "Contacts": "Site PI:\nJonathan Yeung (Arm 1)",
       "NCT number": "NCT04219137",
       "Study status": "Active",
       "Schema image": null,
-      "Key criteria (for PDF)": "Both locally advanced and metastatic. ",
+      "Key criteria (for PDF)": "Locally advanced gastroesophageal adenocarcinoma ",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
-      "Disease Setting": "1st line",
+      "Disease Setting": "1L Metastatic",
+      "Trial Name": "MOCHA",
+      "Full title": "Molecular characteristics of gastroesophageal adenocarcinoma ",
+      "Additional notes": "Prospective collection of clinical data, bloods, stool, and tissue ",
+      "Tissue Requirements": "Baseline fresh tissue biopsy ",
+      "Biomarker/unselected": null,
+      "Trial Intervention/Arms": "Arm 2: metastatic/unresectable gastroesophageal adenocarcinoma",
+      "Eligibility ": "\"Chemotherapy-naive patients \nArm 2: \nMinimum of 3 x 18G good quality tumour cores at biopsy\nMust have a measurable lesion by RECIST 1.1\nPatients plan to undergo systemic treatment with platinum-based chemotherapy \"",
+      "Contacts": "Site PI:\nElena Elimova\nelena.elimova@uhn.ca (Arm 2)",
+      "NCT number": "NCT04219137",
+      "Study status": "Active",
+      "Schema image": null,
+      "Key criteria (for PDF)": "Metastatic gastroesophageal adenocarcinoma ",
+      "PI contact (for PDF)": "elena.elimova@uhn.ca "
+    },
+    {
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "ARTEMIDE-Gastric01 ",
       "Full title": "A Randomized, Phase III Study of Rilvegostomig in Combination with Fluoropyrimidine and Trastuzumab Deruxtecan versus Trastuzumab, Chemotherapy, and Pembrolizumab for the First-line Treatment of HER2-positive Gastric Cancer ",
       "Additional notes": null,
@@ -275,7 +291,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
     {
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Name": "GA.4 ",
       "Full title": "A Randomized Phase II Study of Paclitaxel and Ramucirumab +/- Zanidatamab in HER2 Positive Advanced Gastroesophageal Adenocarcinoma",
       "Additional notes": null,
@@ -307,7 +323,7 @@
       "PI contact (for PDF)": "elliot.wakeam@uhn.ca"
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Non-Therapeutic",
       "Trial Name": "GEAR",
       "Full title": "Gastroesophageal and Endocrine Cancer Registry ",
       "Additional notes": "Prospective collection of clinical data, bloods, stool, and tissue ",
@@ -323,7 +339,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
     {
-      "Disease Setting": "Prior to any treatment ",
+      "Disease Setting": "Non-Therapeutic",
       "Trial Name": "IRONGOOSE",
       "Full title": "The Incidence of Iron Deficiency Anemia Across the Continuum of Care in Adult Patients Undergoing Treatment for Esophageal Cancer",
       "Additional notes": null,
@@ -339,7 +355,7 @@
       "PI contact (for PDF)": "elliot.wakeam@uhn.ca"
     },
     {
-      "Disease Setting": "Resectable",
+      "Disease Setting": "Perioperative",
       "Trial Name": "DEFEAT",
       "Full title": "Deciphering Factors of Treatment Resistance in Gastrointestinal Cancers",
       "Additional notes": "Prospective collection of clinical data, tissue",
@@ -355,7 +371,7 @@
       "PI contact (for PDF)": "karineh.kazazian@uhn.ca"
     },
     {
-      "Disease Setting": "Prior to any systemic treatment ",
+      "Disease Setting": "Locally Advanced",
       "Trial Name": "NEEDS",
       "Full title": "Neoadjuvant Chemoradiotherapy and Surgery for Esophageal Squamous Cell Carcinoma Versus Definitive Chemoradiotherapy With Salvage Surgery as Needed",
       "Additional notes": "NEEDS is a pragmatic open-label, randomized, controlled, phase III,\nmulticenter trial with three co-primary endpoints compared in a\nhierarchical sequence. The first co-primary endpoint, tested with a noninferiority\nhypothesis for the experimental intervention (dCRT with\nsurveillance and salvage esophagectomy only when needed), is overall\nsurvival (OS). The second co-primary endpoint, tested with a superiority\nhypothesis for the experimental intervention, is Global HRQOL 12 months\nafter randomization. This comparison will only be formally performed if\nnon-inferiority between the two groups for the OS endpoint is accepted.\nThe third co-primary endpoint, tested with a superiority hypothesis, is\neating restrictions 12 months after randomization. This comparison will\nonly be formally performed if the hypothesis of improved Global HRQOL at\n12 months for the experimental arm is accepted. The trial will be considered positive if at least the first and second co-primary endpoints are met.A target sample size of 1020 patients randomized is planned in order to\nreach 398 events (deaths) during follow-up, which will be sufficient to\ndemonstrate non-inferiority of OS (80% power, 95% one-sided confidence.The control intervention (arm A) is neoadjuvant chemoradiotherapy\naccording to the CROSS trial protocol followed by esophagectomy. The\nexperimental intervention (arm B) is definitive chemoradiotherapy, using\ndefined chemoradiotherapy options, with post treatment surveillance and\nsalvage esophagectomy as needed in order to obtain local tumor control.",
@@ -371,7 +387,7 @@
       "PI contact (for PDF)": "jelena.lukovic@uhn.ca"
     },
     {
-      "Disease Setting": "1L ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "CA2660004 (ROSETTA Gastric-204)",
       "Full title": "A Blinded, Randomized, Phase 2/3 Study of Pumitamig in Combination with Chemotherapy Versus Nivolumab in Combination with Chemotherapy in Participants with Previously Untreated Advanced or Metastatic Gastric, Gastroesophageal Junction, or Esophageal Adenocarcinoma.",
       "Additional notes": "CA2660004 is a global, operationally seamless randomized Phase 2/3 study in the first-line\ntreatment setting of participants with advanced or metastatic HER2-negative GC, GEJC, or EAC\nwith PD-L1 ≥ 1.\nAnti-PD(L)-1 and anti-VEGF drugs have previously proven beneficial in many malignancies.\nPumitamig (also referred to as BMS-986545, BNT327, or PM8002) is a novel bispecific antibody\nthat selectively binds to PD-L1, interrupting the immunosuppressive effect of the tumor on\nimmune cells, and also neutralizes VEGF-A in the tumor microenvironment. Pumitamig has\nshown promising activity in early phase studies across tumor types.\nCA2660004 aims to investigate the safety and efficacy of pumitamig and establish whether the\naddition of pumitamig to chemotherapy can improve survival outcomes in participants with GC,\nGEJC, or EAC with PD-L1 ≥ 1 when compared to nivolumab with chemotherapy.",
@@ -387,7 +403,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
-      "Disease Setting": "1L ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "CLARITY-Gastric 02 (D9803C00001)",
       "Full title": "A Phase III, Multicentre, Randomised Controlled Study of Sonesitatug vedotin in Combination with Capecitabine with or without Rilvegostomig in First-line Claudin18.2-positive, HER2-negative, Advanced/Metastatic Gastric, Gastroesophageal Junction, or Esophageal Adenocarcinoma (CLARITY-Gastric 02).",
       "Additional notes": "This is a Phase III, 2-cohort, randomised, open-label, sponsor-blinded (sponsor does not know which treatment you receive) , multicentre, global study assessing the efficacy and safety of sonesitatug vedotin in combination with capecitabine alone or in combination with rilvegostomig compared with standard of care (SoC) in participants with HER2-negative, unresectable, locally advanced, or metastatic gastric, gastroesophageal junction (GEJ), or esophageal adenocarcinoma expressing CLDN18.2 that has not been treated before, and to assess the clinical performance of the investigational in vitro diagnostics (IVDs). Cohort 1 is a 3-arm design that will evaluate sonesitatug vedotin in combination with rilvegostomig and capecitabine (Arm A) or sonesitatug vedotin in combination with nivolumab and capecitabine (Arm B), versus SoC nivolumab plus CAPOX or FOLFOX (Arm C) in participants who are CLDN18.2 positive and PD-L1 combined positive score (CPS) ≥ 1. Cohort 2 is a 2-arm design that will evaluate sonesitatug vedotin in combination with capecitabine (Arm D) versus CAPOX or FOLFOX alone or in combination with zolbetuximab (Arm E) in participants who are CLDN18.2 positive and PD-L1 CPS < 1 or CPS ≥ 1 and ICI ineligible. Approximately 1200 participants will be randomised in a 1:1:1 ratio in cohort 1, and about 930 participants will be randomised in a 1:1 ratio in cohort 2. Participants will receive study intervention until radiological progression unless there is evidence of unacceptable toxicity, withdrawal of consent, or other criteria for discontinuation are met. After study intervention discontinuation, all participants will undergo an end of treatment (EOT) visit within 7 days and will be followed up for safety assessments at about 30 days and 90 days after their last dose of study intervention, then all participants will be followed up for survival status until death, withdrawal of consent, or the end of the study.",
@@ -403,7 +419,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
-      "Disease Setting": "1L ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "DESTINY-Gastric05 ",
       "Full title": "A MULTICENTER, RANDOMIZED, OPEN-LABEL, PHASE 3 TRIAL OF\nTRASTUZUMAB DERUXTECAN (ENHERTU®) PLUS CHEMOTHERAPY\nPLUS OR MINUS PEMBROLIZUMAB VERSUS CHEMOTHERAPY PLUS\nTRASTUZUMAB PLUS OR MINUS PEMBROLIZUMAB AS FIRST-LINE\nTREATMENT IN PARTICIPANTS WITH UNRESECTABLE, LOCALLY\nADVANCED OR METASTATIC HER2-POSITIVE GASTRIC OR\nGASTROESOPHAGEAL JUNCTION (GEJ) CANCER",
       "Additional notes": null,
@@ -419,7 +435,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
-      "Disease Setting": "Locally Advanced resectable",
+      "Disease Setting": "Perioperative",
       "Trial Name": "AACR-ADOPT-GEA",
       "Full title": "AACR Adaptive Biomarker-Driven Organ Preservation Trial in GE Adenocarcinomas (AACR-ADOPT-GEA)",
       "Additional notes": "AACR-ADOPT-GEA is a two-stage, prospective, multi-center, perioperative biomarker driven open-label study. The study design consists of biomarker-driven sub-studies that include two stages (Stages I and II). Stage I is comprised of two steps: a screening step and a biomarker-directed treatment step. In step 1, eligible patients will sign a screening consent and tumor tissue specimens for biomarker assessment will be collected. Patients may receive one cycle of FLOT\nor mFOLFOX6 while waiting for biomarker results. In step 2, once biomarker results are returned and a biomarker is identified that is included within the platform, patients will sign a second consent for their identified biomarker subgroup. They will then be assigned to a particular biomarker-specific sub-study (i.e., HER2, MSI-H/EBV, claudin-18.2, FGFR2b, or additionally available biomarkers as allowed by the adaptive design) and continue with chemotherapy backbone and a single agent immune checkpoint inhibitor with the addition of a selected specific biomarker driven targeted therapy or immunotherapy. Perioperative mFOLFOX6, which has comparable efficacy and a favorable toxicity profile compared to FLOT, has been selected for use in this study92, 93. Individuals who commence FLOT as the chemotherapy backbone will switch to mFOLFOX6 once a targeted agent is selected for addition. Those individuals who commence mFOLFOX6 will continue it. If all biomarkers are negative and there is no target identified, that individual patient will continue as per current standard of care therapy off study.\nAll patients who are registered and initiate any combination treatment (chemotherapy backbone, an immunotherapy agent, and/or a biomarker-guided agent) will receive 4 months of treatment in the pre-operative setting followed by surgery and post-operative therapy for a total duration of up to 1 year. Upon 24 patients having completed surgery in a particular sub-study, the decision to graduate that respective therapy to Stage II will be based on stipulated statistics, and only successful therapies for each biomarker will enter Stage II.",
@@ -435,7 +451,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca\nlucy.ma@uhn.ca"
     },
     {
-      "Disease Setting": "1L ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "AndroMETa-GEA-977",
       "Full title": "A Phase 2 Randomized Study to Evaluate the Safety, Efficacy, and Optimal Dose of \nTelisotuzumab Adizutecan in Combination with Fluorouracil, Leucovorin, and Budigalimab as First-Line \nTreatment in Subjects with Locally Advanced Unresectable or Metastatic Gastric, Gastroesophageal \nJunction, or Esophageal Adenocarcinoma",
       "Additional notes": null,
@@ -467,7 +483,7 @@
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
     {
-      "Disease Setting": "Locally advanced ",
+      "Disease Setting": "Locally Advanced",
       "Trial Name": "PET-MRI Esophagus",
       "Full title": "Feasibility study of PET-MRI as a platform for image guidance and adaptive radiation therapy in patients with esophagogastric cancer",
       "Additional notes": "In patients with esophageal cancer, we use computed tomography (CT) images and Positron Emission Tomography (PET) images prior to the start of radiation to stage and visualize the cancer. Staging and visualizing the cancer before treatment allows for the radiation team to develop plans that help precisely target the cancer, while providing a higher dose of radiation to areas of known disease. Currently, there are a lack of tools available to identify patients who would benefit from targeted dosing of radiation in esophageal cancer.\nMagnetic Resonance Imaging (MRI) provides better soft tissue contrast compared to conventional CT, and when combined with PET, can potentially provide better visualization of the tumor shape, size, and position. The superior details offered through MRI in visualizing esophageal cancer provides an opportunity to enhance precision radiation treatment design and delivery, especially in radiation courses that incorporate imaging techniques during each treatment session. To date, there is a lack of research on the added value and feasibility of PET-MRI imaging when compared with PET-CT in esophageal cancer. This is a single centre, single arm feasibility study of MR imaging for image guidance in patients with primary esophagogastric tumors. The goal of this study is to gather information that will allow future radiation care teams to incorporate MRI and PET imaging into the radiation treatment workflow for patients with esophageal cancer receiving radiation therapy.",
@@ -5992,6 +6008,71 @@
         "Trial Name": "Celiac SRS",
         "change": "modified",
         "timestamp": "2026-10-30T10:33:49"
+      },
+      {
+        "Trial Name": "MOCHA",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "ARTEMIDE-Gastric01 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "GA.4 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "GEAR",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "IRONGOOSE",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "DEFEAT",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "NEEDS",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "CA2660004 (ROSETTA Gastric-204)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "CLARITY-Gastric 02 (D9803C00001)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "DESTINY-Gastric05 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "AACR-ADOPT-GEA",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "AndroMETa-GEA-977",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "PET-MRI Esophagus",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:15:46"
       }
     ],
     "pNET": [
