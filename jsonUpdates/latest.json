@@ -307,7 +307,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
-      "Disease Setting": "Any line ",
+      "Disease Setting": "Any Line",
       "Trial Name": "TORO ",
       "Full title": "Chemoimmunotherapy followed by Surgery for Oligometastatic Esophageal and Gastric Cancer: A Phase II Clinical Trial",
       "Additional notes": null,
@@ -467,7 +467,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "ULTRAS",
       "Full title": "Ultra-high dose radiation for Liver metastasis using MR-guided TReatment with stereotactic  Ablative Single-fraction (ULTRAS): phase III randomized controlled trial",
       "Additional notes": "Liver metastases from-Histologically confirmed malignancy (colorectal adenocarcinoma, pancreatic adenocarcinoma, gastric adenocarcinoma, head and neck SCC, cervix SCC, skin SCC and NSCLC) with metastatic liver disease detected on imaging. Biopsy of metastasis is preferred, but not mandatory. For those with liver metastases not amenable to surgical \nmetastasectomy, local therapies such as SBRT is considered.\n\nThe purpose of this study is to compare ultra-high dose radiation and high dose radiation using magnetic resonance (MR) guided single-fraction radiation. This means giving a very strong dose of radiation in just one session, guided by a special type of imaging called magnetic resonance imaging (MRI). The use of an ultra-high or high dose of radiation could shrink or stabilize your cancer. Radiation treatment will be delivered on the Magnetic Resonance Linear Accelerator (MRL). The MRL is a radiation treatment machine that allows for greater precision of radiotherapy for cancer treatment.\nThis study has 2 study groups- Group1 and Group 2, Participants will be Randomised by computer in either of the Group.\nGroup 1 will receive 38 Gy single fraction SBRT to Liver metastases and Group 2 will receive 27Gy/single fraction SBRT.\nQuestionnaires about quality of life will be administered -Prior to treatment, at months 1,3,6,12 and 24 months post treatment. Follow up will be done at months 1,3,6,12, 18 and 24 months post treatment. MRI and or CT abdomen (SOC) required prior to treatment (<8week) and on 3, 6,12,18,24 months post SBRT.\nThere is optional part of the study also- Researchers are trying to learn more about cancer and other health problems using blood samples. Researchers would like to see if there are changes in the blood that are associated with the radiation treatment used in this study. This will be done by analyzing the blood samples in a research laboratory at Sunnybrook Health Sciences Centre. Any remaining blood samples from the known future research will be stored. About 30- 40 ml blood will be collected prior to study, at 1 month and 3 months post RT, at the time of progression or recurrence.",
@@ -499,7 +499,7 @@
       "PI contact (for PDF)": "Rebecca.Wong@uhn.ca"
     },
     {
-      "Disease Setting": "Any line ",
+      "Disease Setting": "Any Line",
       "Trial Name": "INEX RT P",
       "Full title": "INEX RT P – Prospective Study on Inhale and Exhale Breath Holds to Improve the Therapeutic Ratio in Upper Abdominal Cancers treated with SBRT",
       "Additional notes": "The INEX RT P study is a prospective cohort study that will enroll 15 patients with primary or metastatic upper abdominal cancers undergoing stereotactic body radiotherapy (SBRT). The study aims to determine whether alternating between inhale and exhale breath-hold positions during the same course of radiation treatment can improve the therapeutic ratio by increasing radiation dose to the tumor while maintaining or reducing dose to nearby critical organs at risk. Participants will undergo both inhale and exhale breath-hold simulation scans, and treatment fractions will be delivered using a combination of these breath-hold phases based on anatomical and dosimetric advantages. The investigators hypothesize that this approach can increase target dose by at least 10% compared with the current standard of using a single breath-hold phase, while preserving normal tissue protection and potentially improving treatment outcomes.",
@@ -515,7 +515,7 @@
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
     },
     {
-      "Disease Setting": "Any line ",
+      "Disease Setting": "Any Line",
       "Trial Name": "Celiac SRS",
       "Full title": "A Prospective Pilot Clinical Trial of Simulation-Free Celiac Plexus Pain Ablation Using Stereotactic Body Radiotherapy in Patients with Cancer-Related Celiac Pain (Celiac SRS)",
       "Additional notes": "This is a prospective, single-arm, pilot feasibility clinical trial designed to evaluate the feasibility and safety of a simulation-free adaptive radiotherapy workflow to enable single-session celiac plexus SBRT planning and delivery. In this trial, the treatment itself is non-investigational (standard-of-care celiac plexus SBRT) but the treatment workflow (simulation-free, using adaptive radiotherapy to compress treatment planning and delivery into a single session) is novel. A standard treatment for pain caused by cancer affecting the celiac plexus (a group of nerves in the upper abdomen behind the stomach and pancreas) is a type of radiation therapy called stereotactic body radiotherapy (SBRT). In the usual process for this type of radiation treatment, the patient would first have a special radiation planning scan called a computer tomography simulation (CT sim) to create\na personalized treatment plan. The planning process usually takes 5 to 10 days, which means treatment may begin up to 2 weeks after the initial CT sim scan. Recent technology has allowed for treatment to be planned without a separate CT sim scan, called a CT sim-free workflow. In this study, investigators will use pre-existing scans (such as diagnostic imaging) to create the patient's treatment plan. On the day\nof treatment, the care team will use a technique called Adaptive Radiotherapy (ART) to adjust the plan based on the patient body's position and anatomy that day, allowing planning and treatment to happen in a single visit.",
@@ -549,7 +549,7 @@
       "PI contact (for PDF)": "arndt.vogel@uhn.ca"
     },
     {
-      "Disease Setting": "1st line",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "ARTEMIDE HCC01",
       "Full title": "A Phase III Randomised, Open Label, Sponsor-Blinded, Multicentre Study of Rilvegostomig in Combination with Bevacizumab with or without Tremelimumab as First-line Treatment in Patients with Advanced Hepatocellular Carcinoma",
       "Additional notes": "ON HOLD. \nSafety Run In has closed. Decision to proceed to next phase will be mid-December. ",
@@ -565,7 +565,7 @@
       "PI contact (for PDF)": "jennifer.knox@uhn.ca "
     },
     {
-      "Disease Setting": "1st Line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "HE.2 (SLIDE-HCC)",
       "Full title": "A Phase II Study of STRIDE (Durvalumab + Tremelimumab) with Lenvatinib Versus Stride Alone in Patients with Unresectable Hepatocellular Carcinoma (SLIDE-HCC)",
       "Additional notes": null,
@@ -581,7 +581,7 @@
       "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
     {
-      "Disease Setting": "1st or 2nd",
+      "Disease Setting": "1L or 2L Metastatic",
       "Trial Name": "CaboTx\n ",
       "Full title": "A Phase II Trial of Cabozantinib in the Treatment of Recurrent Hepatocellular Carcinoma Post Liver Transplant",
       "Additional notes": null,
@@ -597,7 +597,7 @@
       "PI contact (for PDF)": "robert.grant@uhn.ca \njennifer.knox@uhn.ca "
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "TYR430-101",
       "Full title": "A Multicenter, Open-label, First-in-Human Study of TYRA-430 in Advanced Hepatocellular Carcinoma and Other Solid Tumors with Activating FGF/FGFR pathway aberrations",
       "Additional notes": "Participating in Part A\n\nWaitlist for spots. ",
@@ -613,7 +613,7 @@
       "PI contact (for PDF)": "ardnt.vogel@uhn.ca "
     },
     {
-      "Disease Setting": "Last line",
+      "Disease Setting": "Any Line",
       "Trial Name": "ITER-002-HCC",
       "Full title": "A phase 1/2 exploratory study of the TBL1 inhibitor, tegavivint (BC2059), in patients with advanced hepatocellular carcinoma",
       "Additional notes": null,
@@ -629,7 +629,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
     {
-      "Disease Setting": "2nd",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Name": "BANTAM-01",
       "Full title": "A multicenter, open label, non-randomized first-in-human phase 1 dose escalation and expansion study to evaluate the safety, tolerability, pharmacokinetics, and anti-tumor activity of BAY 3547926 alone, and in combination, in participants with advanced hepatocellular carcinoma (HCC)",
       "Additional notes": "This is a Phase 1, open-label, non-randomized, first-in-human study in participants with advanced hepatocellular carcinoma (HCC). \n\nThe purpose of the study is to evaluate the safety, tolerability, PK, anti-tumour activity of BAY 3547926 alone, and in combination in this patient population. \n\nThe study will have 3 phases.\n1. Part 1: Dose Escalation\n2. Part 2: Dose Expansion as monotherapy \n3. Part 3: Dose Expansion in combination with Atezolizumab and Bevacizumab \n\nThe study aims to enroll up to 148 participants globally. Each participants will follow the pre-screening period to test whether they have the particular protein, called GCP3 protein, in their tumor cells, a screening period, study intervention period, active follow-up period and long-term follow-up period. The study duration for each participant will be 48 months in part 1 and 2. Participants will continue to receive the study intervention until disease progression, or they experience unacceptable side effects or if they withdraw from the study.",
@@ -645,7 +645,7 @@
       "PI contact (for PDF)": "ardnt.vogel@uhn.ca "
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "MYTHIC",
       "Full title": "Phase 1/1b Study of the Safety, Pharmacokinetics, Pharmacodynamics and Preliminary Clinical Activity of lunresertib Alone or in Combination with RP-3500 or Debio 0123 in Patients with Advanced Solid Tumors (MYTHIC Study)",
       "Additional notes": "This is a Phase 1/1b, multi-center, open-label study to evaluate the safety, tolerability, PK,\npharmacodynamics, and preliminary efficacy of lunresertib in combination with Debio 0123, a WEE1 kinase inhibitor. The module will be conducted in 2 parts (4a and 4b): dose escalation (Module 4a) in patients with advanced solid tumors harboring either CCNE1 amplification or a deleterious mutation in either FBXW7 or PPP2R1A.\n\nThe study is no longer testing combination of lunresertib and RP-3500 on participants. ",
@@ -677,7 +677,7 @@
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
     {
-      "Disease Setting": "1st Line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "GI012 (HELIO-RT)",
       "Full title": "NRG-GI012: PHASE III RANDOMIZED TRIAL OF IO-BASED SYSTEMIC TREATMENT +/- LIVER SBRT IN HEPATOCELLULAR CANCER WITH MACROVASCULAR INVASION (HELIO-RT)",
       "Additional notes": "NRG-GI012 (HELIO-RT) is a Phase III randomized clinical trial evaluating whether adding liver stereotactic body radiotherapy (SBRT) to first-line immunotherapy-based systemic therapy improves overall survival in patients with hepatocellular carcinoma (HCC) and macrovascular invasion. Eligible patients must have Child-Pugh A or B7 liver function, ECOG 0-2, and may have limited extrahepatic disease. Participants are randomized 1:1 to receive either IO-based systemic therapy alone (atezolizumab/bevacizumab, durvalumab/tremelimumab, or nivolumab/ipilimumab) or the same systemic therapy combined with 5-fraction liver SBRT. The primary endpoint is overall survival, while secondary endpoints include progression-free survival, objective response rate, vascular recanalization, AFP response, toxicity, liver function outcomes, and quality of life. The study plans to randomize 226 patients and is based on the hypothesis that the addition of SBRT will improve median overall survival from approximately 14.3 months to 23.4 months in this high-risk HCC population.",
@@ -693,7 +693,7 @@
       "PI contact (for PDF)": "aruz.mesci@uhn.ca"
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Locally Advanced",
       "Trial Name": "SOCRATES HCC",
       "Full title": "A Randomized controlled trial of Standard Of Care versus RadioAblaTion in Early Stage\nHepatoCellular Carcinoma",
       "Additional notes": "The study is designed as a phase II, prospective, randomised, parallel and open-label,\nmulti-institutional superiority trial for patients with newly diagnosed early stage (BCLC 0/A) ,\nsolitary ≤8cm nodule HCC, ineligible for surgical resection or transplantation.\nThe SOCRATES HCC study is looking at whether a type of radiotherapy called Stereotactic\nAblative Body Radiotherapy (SABR) can improve outcomes for people with early stage liver\ncancer compared to current standard treatments.\nPeople who join the study will be placed into one of two groups based on the size of their tumour\nand whether thermal ablation is an appropriate treatment for them. The study will include about\n218 participants in total.\n- Cohort 1: About 118 people with a single tumour 3 cm or smaller who are able to have thermal\nablation. They will be randomly assigned to receive either SABR or thermal ablation.\n- Cohort 2: About 100 people with a single tumour larger than 3 cm or who cannot safely have\nthermal ablation. They will be randomly assigned to receive either SABR or the current standard\nof care. Standard care may include thermal ablation, transarterial chemoembolisation (TACE), or\ntransarterial radioembolisation (TARE).\nThermal ablation treatments such as radiofrequency ablation (RFA) and microwave ablation\n(MWA) use heat from a probe placed directly into the tumour to kill cancer cells. Transarterial\ntreatments such as TACE and TARE use chemotherapy or radioactive particles delivered through\nthe blood vessels feeding the tumour. SABR uses highly targeted, high energy x-rays from\noutside the body to destroy the tumour.\nThe main goal of the study is to see whether SABR can better control the tumour at two years\ncompared to current treatments. The study will also look at other important outcomes such as\nprogression free survival, overall survival, side effects, quality of life and people's experiences of\ntheir treatment.",
@@ -709,7 +709,7 @@
       "PI contact (for PDF)": "Michael.Yan@uhn.ca"
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "INEX RT P",
       "Full title": "INEX RT P – Prospective Study on Inhale and Exhale Breath Holds to Improve the Therapeutic Ratio in Upper Abdominal Cancers treated with SBRT",
       "Additional notes": "The INEX RT P study is a prospective cohort study that will enroll 15 patients with primary or metastatic upper abdominal cancers undergoing stereotactic body radiotherapy (SBRT). The study aims to determine whether alternating between inhale and exhale breath-hold positions during the same course of radiation treatment can improve the therapeutic ratio by increasing radiation dose to the tumor while maintaining or reducing dose to nearby critical organs at risk. Participants will undergo both inhale and exhale breath-hold simulation scans, and treatment fractions will be delivered using a combination of these breath-hold phases based on anatomical and dosimetric advantages. The investigators hypothesize that this approach can increase target dose by at least 10% compared with the current standard of using a single breath-hold phase, while preserving normal tissue protection and potentially improving treatment outcomes.",
@@ -3611,6 +3611,56 @@
         "Trial Name": "SOCRATES HCC",
         "change": "modified",
         "timestamp": "2026-10-30T10:10:46"
+      },
+      {
+        "Trial Name": "ARTEMIDE HCC01",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "HE.2 (SLIDE-HCC)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "CaboTx\n ",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "TYR430-101",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "ITER-002-HCC",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "BANTAM-01",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "MYTHIC",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "GI012 (HELIO-RT)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "SOCRATES HCC",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
       }
     ],
     "Gastroesophageal": [
@@ -6073,6 +6123,26 @@
         "Trial Name": "PET-MRI Esophagus",
         "change": "modified",
         "timestamp": "2026-11-30T10:15:46"
+      },
+      {
+        "Trial Name": "TORO ",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "ULTRAS",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
+      },
+      {
+        "Trial Name": "Celiac SRS",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:30:17"
       }
     ],
     "pNET": [
