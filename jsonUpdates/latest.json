@@ -14,6 +14,7 @@
       "NCT number": "NCT06792695",
       "Study status": "Not recruiting",
       "Schema image": "NCT06792695.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "pMMR/MSS status.\nNo radiological evidence of liver metastasis.\nNeoadjuvant/adjuvant chemotherapy where > 6 months have elapsed is allowed.",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -31,6 +32,7 @@
       "NCT number": "NCT04929223",
       "Study status": "Active",
       "Schema image": "NCT04929223.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "KRAS G12C.\n2 cycles of chemo allowed.",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -48,6 +50,7 @@
       "NCT number": "NCT04421820",
       "Study status": "Active",
       "Schema image": "NCT04421820.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Progressing on 1st line FOLFIRI.\nMust have received only 1 prior line of therapy in the metastatic setting but remain naïve to oxaliplatin.\n",
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
@@ -65,6 +68,7 @@
       "NCT number": "NCT06885034",
       "Study status": "Not recruiting",
       "Schema image": "NCT06885034.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "No prior irinotecan exposure.\nReceived at least 1 and no more than 2 lines of systemic treatment for advanced CRC.",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -82,6 +86,7 @@
       "NCT number": "NCT06948448",
       "Study status": "Active",
       "Schema image": "NCT06948448.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "LA/mCRC. No prior systermic treatment.\nPD-L1  \nCPS > 1 (expected to be 40%).",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -99,6 +104,7 @@
       "NCT number": "NCT04855656",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "CCNE-1 amplification, FBXW7 mutation, or PPP2R1A mutation.",
       "PI contact (for PDF)": "Stephanie.Lheureux@uhn.ca"
     },
@@ -116,6 +122,7 @@
       "NCT number": "NCT05379595",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Treatment-naïve for right-sided unresectable/mCRC and eligible for mFOLFOX6.",
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
@@ -133,6 +140,7 @@
       "NCT number": "NCT06997497",
       "Study status": "Active",
       "Schema image": "NCT06997497.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "KRAS G12C-mutant pMMR/non-MSI-H LA/mCRC. Comparing MK-1084 (calderasib), cetuximab, and mFOLFOX6 vs. mFOLFOX6 with or without bevacizumab.",
       "PI contact (for PDF)": "Lucy.Ma@uhn.ca"
     },
@@ -150,6 +158,7 @@
       "NCT number": "NCT07222800",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "1L PF-08634404 (antibody targeting both PD-1 and VEGF-A)+mFOLFOX6 VS bevacizumab+mFOLFOX6 in mCRC with attempted or known RAS (KRAS/NRAS) mutation.",
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
@@ -167,6 +176,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "mCRC and anal cancer patients (Age ≥ 18 years) staying at PMH to start a new line of systemic therapy.",
       "PI contact (for PDF)": "enrique.sanzgarcia@uhn.ca"
     },
@@ -184,6 +194,7 @@
       "NCT number": " NCT06362395",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Metastatic liver disease from eligible primary cancers (colorectal, pancreatic, gastric, head and neck, cervical, skin SCC, or NSCLC), with 1-3 liver metastases suitable for MR-guided SBRT, ECOG 0-2, Child-Pugh A liver function, and life expectancy >6 months.",
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
@@ -201,6 +212,7 @@
       "NCT number": "NCT03900429",
       "Study status": "Active",
       "Schema image": "MAESTRO.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Patients with pathologically proven diagnosis of anal SCC.\nClinical stage T1-4 N0-1 M0 (UICC/AJCC TNM 8th Ed).\nAny involved regional node must be ≤ 4 cm on maximum diameter based on clinical \nand radiographic assessment.",
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
@@ -218,6 +230,7 @@
       "NCT number": "NCT07284849",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": ">12 monthsfrom completing\nadjuvant therapy to recurrence;\nMSI-H/BRAF V600E excluded",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -235,6 +248,7 @@
       "NCT number": "NCT06820463",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "No RAS/RAF mutation",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -252,6 +266,7 @@
       "NCT number": "NCT07594691",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
     }
@@ -271,6 +286,7 @@
       "NCT number": "NCT04219137",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Locally advanced gastroesophageal adenocarcinoma ",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -288,6 +304,7 @@
       "NCT number": "NCT04219137",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Metastatic gastroesophageal adenocarcinoma ",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -305,6 +322,7 @@
       "NCT number": "NCT06764875",
       "Study status": "Active",
       "Schema image": "NCT06764875.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Her-2 + and PDL1 CPS ≥ 1. \nLVEF ≥ 55% within 28 days before randomization.",
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
@@ -322,6 +340,7 @@
       "NCT number": "NCT06043427",
       "Study status": "Not Recruiting",
       "Schema image": "NCT06043427.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Her-2 + (central confirmation).  \nReceived and failed at least one prior trastuzumab-containing regimen in combination with platinum-based chemotherapy.",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -339,6 +358,7 @@
       "NCT number": "NCT06668454",
       "Study status": "Active",
       "Schema image": "NCT06668454.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Oligometastatic disease (up to 5 sites).\nCandidates for both systemic therapy and surgical resection.",
       "PI contact (for PDF)": "elliot.wakeam@uhn.ca"
     },
@@ -356,6 +376,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Those who decline or are or not eligible for MOCHA.",
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
@@ -373,6 +394,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Patients who are scheduled to undergo treatment including surgery, radiation therapy, chemotherapy, or any combination of these.",
       "PI contact (for PDF)": "elliot.wakeam@uhn.ca"
     },
@@ -390,6 +412,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Undergoing a curative-intent resection or biopsy of gastric, colorectal, or small bowel cancer.",
       "PI contact (for PDF)": "karineh.kazazian@uhn.ca"
     },
@@ -407,6 +430,7 @@
       "NCT number": "NCT04460352",
       "Study status": "Active",
       "Schema image": "NCT04460352.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "SCC of the esophagus in locally advanced stages cT1 N+ or cT2-4a any N, M0.",
       "PI contact (for PDF)": "jelena.lukovic@uhn.ca"
     },
@@ -424,6 +448,7 @@
       "NCT number": "NCT07221149",
       "Study status": "Not Recruiting",
       "Schema image": "NCT07221149.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Advanced or mGC, GEJC, or distal EAC with no prior systemic treatment. Earlier adjuvant or neoadjuvant therapy is allowed if completed over 6 months before diagnosis, recurrence or mets.",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -441,6 +466,7 @@
       "NCT number": "NCT07431281",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "CLDN18.2+ and PD-L1.",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -458,6 +484,7 @@
       "NCT number": "NCT06731478",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "HER2 positive",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -475,6 +502,7 @@
       "NCT number": "NCT07290985",
       "Study status": "Active",
       "Schema image": "NCT07290985.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "HER2 positive and PDL1 TAP >=1%",
       "PI contact (for PDF)": "elena.elimova@uhn.ca\nlucy.ma@uhn.ca"
     },
@@ -492,6 +520,7 @@
       "NCT number": "NCT06628310",
       "Study status": "Not Recruiting",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Not biomarker selected.\nHER2 negative\n",
       "PI contact (for PDF)": "elena.elimova@uhn.ca "
     },
@@ -509,6 +538,7 @@
       "NCT number": " NCT06362395",
       "Study status": "Active",
       "Schema image": "NCT06362395.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Metastatic liver disease from eligible primary cancers (colorectal, pancreatic, gastric, head and neck, cervical, skin SCC, or NSCLC), with 1-3 liver metastases suitable for MR-guided SBRT, ECOG 0-2, Child-Pugh A liver function, and life expectancy >6 months.",
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
@@ -526,6 +556,7 @@
       "NCT number": "NCT05796102",
       "Study status": "Active",
       "Schema image": "NCT05796102.jpg",
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Study of MRI imaging for image guidance in patients diagnosed with locally advanced esophageal cancer being considered for conventional RT >4 weeks. ",
       "PI contact (for PDF)": "Rebecca.Wong@uhn.ca"
     },
@@ -543,6 +574,7 @@
       "NCT number": "NCT07594691",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
     },
@@ -560,6 +592,7 @@
       "NCT number": "NCT07117032",
       "Study status": "Active",
       "Schema image": "NCT07117032.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": " Cancer affecting the celiac plexus (a group of nerves in the upper abdomen behind the stomach and pancreas). Advanced Cancer affecting celiac plexus, unresectable or metastatic",
       "PI contact (for PDF)": "Michael.Yan@uhn.ca"
     }
@@ -579,6 +612,7 @@
       "NCT number": "NCT05185505",
       "Study status": "Active",
       "Schema image": "NCT05185505.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "HCC, candidate for liver transplant. ",
       "PI contact (for PDF)": "arndt.vogel@uhn.ca"
     },
@@ -596,6 +630,7 @@
       "NCT number": "NCT06921785",
       "Study status": "Not Recruiting",
       "Schema image": "NCT06921785.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "HCC, not prior systemic therapy. \nNo main portal vein thrombosis.",
       "PI contact (for PDF)": "jennifer.knox@uhn.ca "
     },
@@ -613,6 +648,7 @@
       "NCT number": "NCT06880523",
       "Study status": "Active",
       "Schema image": "NCT06880523.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "HCC, no prior systemic therapy\nVP4, Child-Pugh B7 eligible.",
       "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
@@ -630,6 +666,7 @@
       "NCT number": "NCT04204850",
       "Study status": "Active",
       "Schema image": "NCT04204850.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Recurrence after transplant. ",
       "PI contact (for PDF)": "robert.grant@uhn.ca \njennifer.knox@uhn.ca "
     },
@@ -647,6 +684,7 @@
       "NCT number": "NCT06915753",
       "Study status": "Active",
       "Schema image": "NCT06915753.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "FGF, FGFR4/3 pathway alterations. ",
       "PI contact (for PDF)": "ardnt.vogel@uhn.ca "
     },
@@ -664,6 +702,7 @@
       "NCT number": "NCT05797805",
       "Study status": "Not Recruiting",
       "Schema image": "NCT05797805.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "CTNNB1 or AXIN1. \nPre- and on treatment biopies. ",
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
@@ -681,6 +720,7 @@
       "NCT number": "NCT06764316",
       "Study status": "Active",
       "Schema image": "NCT06764316.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Glypican-3 + on IHC.",
       "PI contact (for PDF)": "ardnt.vogel@uhn.ca "
     },
@@ -698,6 +738,7 @@
       "NCT number": "NCT04855656",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "CCNE-1 amplification, FBXW7 mutation, or PPP2R1A mutation.",
       "PI contact (for PDF)": "Stephanie.Lheureux@uhn.ca"
     },
@@ -715,6 +756,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "All patients undergoing HPB robotic surgeries at UHN from January 1st, 2021, until the end of the study (estimated 2030).",
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
@@ -732,6 +774,7 @@
       "NCT number": "NCT07166406",
       "Study status": "Active",
       "Schema image": "NCT07166406.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Advanced/Unresectable Hepatocellular Carcinoma (HCC) with Macrovascular Invasion, Metastatic disease allowed",
       "PI contact (for PDF)": "aruz.mesci@uhn.ca"
     },
@@ -749,6 +792,7 @@
       "NCT number": "NCT07628751, NCT01994720",
       "Study status": "Active",
       "Schema image": "SOCRATES.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "early-stage liver cancer largest diameter ≤8 cm (BCLC stage 0 or A). \nAs per local multidisciplinary HCC meeting consensus patient is suitable for percutaneous \nablation and/or transarterial therapies and not suitable for or declined liver resection and not \nplanned for liver transplantation.",
       "PI contact (for PDF)": "Michael.Yan@uhn.ca"
     },
@@ -766,6 +810,7 @@
       "NCT number": "NCT07594691",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": " Laura.Dawson@uhn.ca"
     }
@@ -785,6 +830,7 @@
       "NCT number": "NCT06467357",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Unresectable, previously untreated, locally advanced or metastatic.\nHer-2 +",
       "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
@@ -802,6 +848,7 @@
       "NCT number": "NCT07221253",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "1L, advanced BTC",
       "PI contact (for PDF)": "arndt.vogel@uhn.ca "
     },
@@ -819,6 +866,7 @@
       "NCT number": "NCT06282575",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Locally advanced unresectable or metastatic BTC, Her-2 +",
       "PI contact (for PDF)": "arndt.vogel@uhn.ca "
     },
@@ -836,6 +884,7 @@
       "NCT number": "NCT06915753",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "FGF/FGFR pathway alteration.",
       "PI contact (for PDF)": "arndt.vogel@uhn.ca"
     },
@@ -853,6 +902,7 @@
       "NCT number": null,
       "Study status": "Not Recruiting",
       "Schema image": "CAN-PREFER.png",
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Underwent genomic testing at UHN through the Prosper-PANC Study, HPB Tissue Banking Study or LeGresley Biliary Registry.",
       "PI contact (for PDF)": "robert.grant@uhn.ca"
     },
@@ -870,6 +920,7 @@
       "NCT number": "NCT06569225",
       "Study status": "Active",
       "Schema image": "NCT06569225.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Complete surgical resection must be achievable.",
       "PI contact (for PDF)": "arndt.vogel@uhn.ca"
     },
@@ -887,6 +938,7 @@
       "NCT number": "NCT05123482",
       "Study status": "Not Recruiting",
       "Schema image": "NCT05123482.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Documented positive B7-H4 expression.\nParticipants must have received at least 1 but no more than 2 prior LOT for metastatic/relapsed disease.",
       "PI contact (for PDF)": "Amit.Oza@uhn.ca"
     },
@@ -904,6 +956,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "All patients undergoing HPB robotic surgeries at UHN from January 1st, 2021, until the end of the study (estimated 2030).",
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
@@ -921,6 +974,7 @@
       "NCT number": "NCT07594691",
       "Study status": "active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
     }
@@ -940,6 +994,7 @@
       "NCT number": "NCT06453486",
       "Study status": "Active",
       "Schema image": "NCT06453486.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Unresectable PDAC on 1L. chemotherapy >16 weeks without progression. ",
       "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
@@ -957,6 +1012,7 @@
       "NCT number": "NCT06813079",
       "Study status": "Active",
       "Schema image": "NCT06813079.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Disease progression post-SOC (Cohort A).\nStable disease or partial response to FOLFIRINOX after ≥4 months (Cohort B).",
       "PI contact (for PDF)": "robert.grant@uhn.ca"
     },
@@ -974,6 +1030,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "All patients diagnosed with PDAC.",
       "PI contact (for PDF)": "robert.grant@uhn.ca"
     },
@@ -991,6 +1048,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Diagnosis of HCC, PDAC or CCA, including all histological subtypes or mixed histology.\nAssessed and/or treated at UHN.",
       "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
@@ -1008,6 +1066,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Planned for/receiving  chemotherapy. \nPts. with no email address,  inability to fluently speak and read English and those admitted as an inpatient at enrolment are excluded.",
       "PI contact (for PDF)": "robert.grant@uhn.ca"
     },
@@ -1025,6 +1084,7 @@
       "NCT number": "NCT06885034",
       "Study status": "Not Recruiting",
       "Schema image": "NCT06885034.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Must have received no more than 1 line of therapy for advanced PDAC, with PD on neoadjuvant or adjuvant chemo during treatment or within 6 months of EOT.",
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
@@ -1042,6 +1102,7 @@
       "NCT number": "NCT04855656",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "CCNE-1 amplification, FBXW7 mutation, or PPP2R1A mutation.",
       "PI contact (for PDF)": "Stephanie.Lheureux@uhn.ca"
     },
@@ -1059,6 +1120,7 @@
       "NCT number": null,
       "Study status": "Not Recruiting",
       "Schema image": "CAN-PREFER.png",
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Underwent genomic testing at UHN through the Prosper-PANC Study, HPB Tissue Banking Study or LeGresley Biliary Registry.",
       "PI contact (for PDF)": "robert.grant@uhn.ca"
     },
@@ -1076,6 +1138,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Patients undergoing distal pancreatectomy for any diagnosis at UHN (PDAC, IPMN, pNET).",
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
@@ -1093,6 +1156,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "All patients undergoing HPB robotic surgeries at UHN from January 1st, 2021, until the end of the study (estimated 2030).",
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
@@ -1110,6 +1174,7 @@
       "NCT number": "NCT06989437",
       "Study status": "Not Recruiting",
       "Schema image": "NCT06989437.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Cachexia defined by Fearon criteria of weight loss. Completed 1 x 28-day cycle of 1L nab-paclitaxel and gemcitabine or 2 x 14-day cycles of FOLFIRINOX and prior to receiving Cycle 2.",
       "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
@@ -1127,6 +1192,7 @@
       "NCT number": "NCT07522073",
       "Study status": "Active",
       "Schema image": "NCT07522073.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Documented KRAS G12D mutation in tumor tissue or blood (eg, ctDNA genetic testing).\n\nNo prior systemic treatment for metastatic PDAC.",
       "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
@@ -1144,6 +1210,7 @@
       "NCT number": "NCT07644559",
       "Study status": "Not Recruiting",
       "Schema image": "NCT07644559.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "KRAS G12D mutation.\n\nProgression during or following their most recent prior line of therapy.\n\nOnly 1 prior line of therapy in the metastatic disease setting (prior adjuvant or neoadjuvant is counted as a line of therapy if progression occurred during treatment or within 6 months of completion).",
       "PI contact (for PDF)": "jennifer.knox@uhn.ca"
     },
@@ -1161,6 +1228,7 @@
       "NCT number": "NCT07491445",
       "Study status": "Not Recruiting",
       "Schema image": "NCT07491445.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "RAS mutation status (either mutant or WT). 1L mPDAC, previously untreated in met. setting, diagnosed ≤6 weeks before consent. Availability of archival tissue within 5 years of randomization.",
       "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
@@ -1178,6 +1246,7 @@
       "NCT number": "NCT05132244",
       "Study status": "Active",
       "Schema image": "NCT05132244.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "mPDAC planned for 1L, evaluable disease by RECIST 1.1. Excluded if prior therapy for mPDAC or T1D/T2D where where strict glucose control and close endocrinology follow-up is already indicated.",
       "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
@@ -1195,6 +1264,7 @@
       "NCT number": "NCT06219941",
       "Study status": "Not Recruiting",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Biomarker: Claudin 18.2 protein",
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
@@ -1212,6 +1282,7 @@
       "NCT number": " NCT06362395",
       "Study status": "Active",
       "Schema image": "NCT06362395.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Metastatic liver disease from eligible primary cancers (colorectal, pancreatic, gastric, head and neck, cervical, skin SCC, or NSCLC), with 1-3 liver metastases suitable for MR-guided SBRT, ECOG 0-2, Child-Pugh A liver function, and life expectancy >6 months.",
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
@@ -1229,6 +1300,7 @@
       "NCT number": "NCT07252232",
       "Study status": "Not Recruiting",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "RAS-mutated PDAC (WT or mutant); R0/R1 resection completed. Minimum of 4 months of neoadjuvant/adjuvant chemotherapy; no evidence of recurrence.",
       "PI contact (for PDF)": "erica.tsang@uhn.ca"
     },
@@ -1246,6 +1318,7 @@
       "NCT number": "NCT07594691",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
     },
@@ -1263,6 +1336,7 @@
       "NCT number": "NCT07117032",
       "Study status": "Active",
       "Schema image": "NCT07117032.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": " Cancer affecting the celiac plexus (a group of nerves in the upper abdomen behind the stomach and pancreas). Advanced Cancer affecting celiac plexus, unresectable or metastatic",
       "PI contact (for PDF)": "Michael.Yan@uhn.ca"
     },
@@ -1280,6 +1354,7 @@
       "NCT number": "NCT07756281",
       "Study status": "Active",
       "Schema image": "NCT07756281.png",
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "1L maintenance, 2L, or 3L for PDAC or pancreatic acinar carcinoma who have previously received FOLFIRINOX or cisplatin/gemcitabine (unless ineligible/intolerant).\n\nAt least two participants enrolled in each dose escalation cohort must have an activating KRAS mutation and a known or suspected pathogenic deleterious germline or somatic mutation in BRCA1, BRCA2, PALB2, RAD51C, RAD51D, or BARD1, identified by local assay. Participants without a specific HRR-related mutation must have a documented activating KRAS mutation to be eligible.",
       "PI contact (for PDF)": "erica.tsang@uhn.ca"
     }
@@ -1299,6 +1374,7 @@
       "NCT number": "NCT04924075",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "PNET who have progressed on everolimus or sunitinib. ",
       "PI contact (for PDF)": "raymond.jang@uhn.ca "
     },
@@ -1316,6 +1392,7 @@
       "NCT number": "NCT04855656",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "CCNE-1 amplification, FBXW7 mutation, or PPP2R1A mutation.",
       "PI contact (for PDF)": "Stephanie.Lheureux@uhn.ca"
     },
@@ -1333,6 +1410,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "Patients undergoing distal pancreatectomy for any diagnosis at UHN (PDAC, IPMN, pNET).",
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
@@ -1350,6 +1428,7 @@
       "NCT number": null,
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": "All patients undergoing HPB robotic surgeries at UHN from January 1st, 2021, until the end of the study (estimated 2030).",
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
@@ -1367,6 +1446,7 @@
       "NCT number": "NCT05050942",
       "Study status": "Not recruiting",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Well-differentiated NET of GEP or presumed GEP origin. Somatostatin receptor (SSTR)-positive.",
       "PI contact (for PDF)": "raymond.jang@uhn.ca"
     },
@@ -1384,6 +1464,7 @@
       "NCT number": "NCT07594691",
       "Study status": "Active",
       "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
     },
@@ -1401,6 +1482,7 @@
       "NCT number": "NCT07117032",
       "Study status": "Active",
       "Schema image": "NCT07117032.jpg",
+      "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": " Cancer affecting the celiac plexus (a group of nerves in the upper abdomen behind the stomach and pancreas). Advanced Cancer affecting celiac plexus, unresectable or metastatic",
       "PI contact (for PDF)": "Michael.Yan@uhn.ca"
     }
@@ -1419,7 +1501,8 @@
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nDr. Jennifer Knox\nJennifer.Knox@uhn.ca\n416-946-2000 x 5131\n\nStudy Nurse:\nMary (Lan) Wei\nMarylan.Wei@uhn.ca\n\nStudy Data Coordinator:\nMorteza Azhdarzadeh\nMorteza.Azhdarzadeh@uhn.ca",
       "NCT number": "NCT07644559",
-      "Schema image": "Active"
+      "Schema image": "NCT07644559.png",
+      "Add to the PDF Community List (Yes/No)?": "Yes"
     }
   ],
   "Closed": [
@@ -1891,7 +1974,7 @@
     {
       "Organ Group": "CCA",
       "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Intervention/Arms": "Currently enrolling in AMG 436 (WRN inhibitor) monotherapy ",
       "Key criteria": "MSI-H/dMMR m/LA solid tumor. Progressed on  ≥1 prior systemic therapy (including at least one prior anti-PD-1/PD-L1 therapy if available) or be intolerant to SoC. No participants with Werner syndrome, no prior tx with WRN helicase inhibitor.",
       "Full Eligibility Criteria ": null,
@@ -1901,7 +1984,7 @@
     {
       "Organ Group": "CRC",
       "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Intervention/Arms": "Currently enrolling in AMG 436 (WRN inhibitor) monotherapy ",
       "Key criteria": "MSI-H/dMMR m/LA solid tumor. Progressed on  ≥1 prior systemic therapy (including at least one prior anti-PD-1/PD-L1 therapy if available) or be intolerant to SoC. No participants with Werner syndrome, no prior tx with WRN helicase inhibitor.",
       "Full Eligibility Criteria ": null,
@@ -1911,7 +1994,7 @@
     {
       "Organ Group": "HCC",
       "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Intervention/Arms": "Currently enrolling in AMG 436 (WRN inhibitor) monotherapy ",
       "Key criteria": "MSI-H/dMMR m/LA solid tumor. Progressed on  ≥1 prior systemic therapy (including at least one prior anti-PD-1/PD-L1 therapy if available) or be intolerant to SoC. No participants with Werner syndrome, no prior tx with WRN helicase inhibitor.",
       "Full Eligibility Criteria ": null,
@@ -1921,7 +2004,7 @@
     {
       "Organ Group": "GE",
       "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Intervention/Arms": "Currently enrolling in AMG 436 (WRN inhibitor) monotherapy ",
       "Key criteria": "MSI-H/dMMR m/LA solid tumor. Progressed on  ≥1 prior systemic therapy (including at least one prior anti-PD-1/PD-L1 therapy if available) or be intolerant to SoC. No participants with Werner syndrome, no prior tx with WRN helicase inhibitor.",
       "Full Eligibility Criteria ": null,
@@ -1931,7 +2014,7 @@
     {
       "Organ Group": "PDAC",
       "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Intervention/Arms": "Currently enrolling in AMG 436 (WRN inhibitor) monotherapy ",
       "Key criteria": "MSI-H/dMMR m/LA solid tumor. Progressed on  ≥1 prior systemic therapy (including at least one prior anti-PD-1/PD-L1 therapy if available) or be intolerant to SoC. No participants with Werner syndrome, no prior tx with WRN helicase inhibitor.",
       "Full Eligibility Criteria ": null,
@@ -1941,7 +2024,7 @@
     {
       "Organ Group": "pNET",
       "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
-      "Disease Setting": "2L+",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Intervention/Arms": "Currently enrolling in AMG 436 (WRN inhibitor) monotherapy ",
       "Key criteria": "MSI-H/dMMR m/LA solid tumor. Progressed on  ≥1 prior systemic therapy (including at least one prior anti-PD-1/PD-L1 therapy if available) or be intolerant to SoC. No participants with Werner syndrome, no prior tx with WRN helicase inhibitor.",
       "Full Eligibility Criteria ": null,
@@ -1951,7 +2034,7 @@
     {
       "Organ Group": "CCA",
       "Trial Name": "MK-2010 (PD-1 x VEGF bispecific antibody)",
-      "Disease Setting": "1L",
+      "Disease Setting": "1L Metastatic",
       "Trial Intervention/Arms": "Given in combination with gem/cis",
       "Key criteria": "Untreated in 1L setting",
       "Full Eligibility Criteria ": null,
@@ -1961,7 +2044,7 @@
     {
       "Organ Group": "HCC",
       "Trial Name": "MK-2010 (PD-1 x VEGF bispecific antibody)",
-      "Disease Setting": "1L",
+      "Disease Setting": "1L Metastatic",
       "Trial Intervention/Arms": "Given as monotherapy",
       "Key criteria": "Untreated in 1L setting",
       "Full Eligibility Criteria ": null,
@@ -1971,7 +2054,7 @@
     {
       "Organ Group": "CRC",
       "Trial Name": "MK-2010 (PD-1 x VEGF bispecific antibody)",
-      "Disease Setting": "1L",
+      "Disease Setting": "1L Metastatic",
       "Trial Intervention/Arms": "Given in combination with FOLFOX",
       "Key criteria": "Untreated in 1L setting",
       "Full Eligibility Criteria ": null,
@@ -1981,7 +2064,7 @@
     {
       "Organ Group": "GE",
       "Trial Name": "MK-2010 (PD-1 x VEGF bispecific antibody)",
-      "Disease Setting": "1L",
+      "Disease Setting": "1L Metastatic",
       "Trial Intervention/Arms": "Given in combination with FOLFOX",
       "Key criteria": "ESCC. Untreated in 1L setting",
       "Full Eligibility Criteria ": null,
@@ -3330,6 +3413,111 @@
         "Trial Name": "SNV1521-102",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "ABLATE (radiation)\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ADOPT\n\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "OPCS Registry",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HPB Banking Protocol\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "WATCH-PC\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "GSK223675",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MYTHIC",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "CAN-PREFER",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "Post operative pain in MIS vs Open Distal Pancreatectomy",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HPB Robotic Surgery Database ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "C3651021 (RIVER)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INCB161734-303 (DAWN-303)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "VS-7375 (TARGET-D 201) - Part B",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "RMC-6236-303 (RASolute 303)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "PEGASUS\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "CLARITY-PanTumour01\n\n",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ULTRAS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "RMC-6236-304 (RASolute 304)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "Celiac SRS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "SNV1521-102",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "HCC": [
@@ -4167,6 +4355,66 @@
         "Trial Name": "INEX RT P",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "BeyondIO (HMLTO002)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ARTEMIDE HCC01",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HE.2 (SLIDE-HCC)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "CaboTx\n ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "TYR430-101",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ITER-002-HCC",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "BANTAM-01",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MYTHIC",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HPB Robotic Surgery Database ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "GI012 (HELIO-RT)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "SOCRATES HCC",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "Gastroesophageal": [
@@ -4916,6 +5164,51 @@
         "Trial Name": "INEX RT P",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "Destiny-BTC01",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "D702NC00001 (ARTEMIDE-Biliary02)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HERIZON-BTC-302 (Sponsor: Jazz pharma)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "SURF-431",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "CAN-PREFER",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "NEOLANGIO",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "BLUESTAR (D6900C00001)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HPB Robotic Surgery Database ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "Preactivation": [
@@ -4988,6 +5281,11 @@
         "Trial Name": "VS-7375 (TARGET-D 201) - Part C",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "VS-7375 (TARGET-D 201) - Part C",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "Closed": [
@@ -6647,6 +6945,81 @@
         "Trial Name": "INEX RT P",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "D798VC00001 (CANTOR)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "WO42758 (INTRINSIC)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "BOLD-100-001 (TRIO039)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "GSK223675 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ONO-4578-10",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MYTHIC",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "61186372GIC2002 (OrigAMI-1)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MK1084-012 (KANDLELIT-012)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "C6461003",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ANCORA",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ULTRAS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MAESTRO",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INCA033890-303",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "M24-533",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "GE": [
@@ -7384,6 +7757,91 @@
         "Trial Name": "Celiac SRS",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "MOCHA",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ARTEMIDE-Gastric01 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "GA.4 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "TORO ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "GEAR",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "IRONGOOSE",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "DEFEAT",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "NEEDS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "CA2660004 (ROSETTA Gastric-204)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "CLARITY-Gastric 02 (D9803C00001)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "DESTINY-Gastric05 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "AACR-ADOPT-GEA",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "AndroMETa-GEA-977",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "ULTRAS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "PET-MRI Esophagus",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "Celiac SRS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "pNET": [
@@ -7671,6 +8129,41 @@
         "Trial Name": "Celiac SRS",
         "change": "modified",
         "timestamp": "2026-11-30T11:14:48"
+      },
+      {
+        "Trial Name": "Belzutifan Advanced Pancreatic Neuroendocrine Tumor (pNET), or Von Hippel-Lindau (VHL) Disease-Associated Tumors (MK-6482-015) ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MYTHIC",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "Post operative pain in MIS vs Open Distal Pancreatectomy",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HPB Robotic Surgery Database ",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "HS-19-657/SORENTO",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "Celiac SRS",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ],
     "PDF ONLY": [
@@ -7713,6 +8206,16 @@
         "Trial Name": "LCB02A",
         "change": "modified",
         "timestamp": "2026-11-30T11:12:22"
+      },
+      {
+        "Trial Name": "A Phase 1/1b Study Evaluating the Safety, Tolerability, and Pharmacokinetics of AMG 436 as Monotherapy and in Combination with Other Therapies in Participants with MSI-H/dMMR Solid Tumors",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
+      },
+      {
+        "Trial Name": "MK-2010 (PD-1 x VEGF bispecific antibody)",
+        "change": "modified",
+        "timestamp": "2026-11-30T11:25:55"
       }
     ]
   }
