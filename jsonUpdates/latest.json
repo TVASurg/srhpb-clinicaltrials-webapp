@@ -982,7 +982,7 @@
   "PDAC": [
     {
       "Disease Setting": "Locally Advanced",
-      "Trial Name": "ABLATE (radiation)\n\n",
+      "Trial Name": "ABLATE (radiation)",
       "Full title": "Ablative radiation therapy with high dose geometric Boost for Locally Advanced pancreatic cancer patients following Treatment response Evaluation of standard of care induction chemotherapy (ABLATE): a phase II clinical trial",
       "Additional notes": "Unresectable PDAC on 1L. chemotherapy >16 weeks without progression. ",
       "Tissue Requirements": "Pre-radiation biopsy optional for WGTS, PDO generation and TME studies.\nUp to 5 cores.",
@@ -1000,7 +1000,7 @@
     },
     {
       "Disease Setting": "2L+ Metastatic",
-      "Trial Name": "ADOPT\n\n\n",
+      "Trial Name": "ADOPT\n",
       "Full title": "ADOPT: ADaptive Organoid-Based Precision Therapy Study in Pancreatic Cancer, A Prospective Single-Arm Phase II Trial",
       "Additional notes": null,
       "Tissue Requirements": "Fresh tumour biopsy optional at screening for WGTS + PDO generation.\nUp to 6 cores. ",
@@ -1036,7 +1036,7 @@
     },
     {
       "Disease Setting": "Non-Therapeutic",
-      "Trial Name": "HPB Banking Protocol\n\n",
+      "Trial Name": "HPB Banking Protocol",
       "Full title": "HPB Banking Protocol",
       "Additional notes": "Prospective collection and banking of tissue, blood, and stool from HPB cancer patients to support future translational research and molecular profiling.",
       "Tissue Requirements": "Fresh tumor collection for WGTS ± organoids",
@@ -1054,7 +1054,7 @@
     },
     {
       "Disease Setting": "Non-Therapeutic",
-      "Trial Name": "WATCH-PC\n\n",
+      "Trial Name": "WATCH-PC",
       "Full title": "Wearable Devices and Remote Toxicity Checks to Predict Health Outcomes in Pancreatic Cancer",
       "Additional notes": "The purpose of this study is to explore how wearable devices and electronic questionnaires can help patients with pancreatic cancer. By tracking vital signs and symptoms, we aim to predict any potential health issues from treatment before they become severe. This could improve patient care and support during their treatment process\"",
       "Tissue Requirements": null,
@@ -1234,7 +1234,7 @@
     },
     {
       "Disease Setting": "1L Metastatic",
-      "Trial Name": "PEGASUS\n\n",
+      "Trial Name": "PEGASUS",
       "Full title": "Pancreatic Cancer Glucose Assessment and Regulation Study",
       "Additional notes": "This is a prospective cohort study investigating the prevalence of hyperglycemia in participants with metastatic PDAC treated with first-line systemic therapy",
       "Tissue Requirements": "No tissue requirements.\nPlasma and serum for correlative analysis collected at C1D1, every 8 weeks on study, and End of Study (or disease progression).",
@@ -1252,7 +1252,7 @@
     },
     {
       "Disease Setting": "1L Metastatic",
-      "Trial Name": "CLARITY-PanTumour01\n\n",
+      "Trial Name": "CLARITY-PanTumour01",
       "Full title": "A Phase II, Open-label, Multi-centre Study to Evaluate Safety, Tolerability, Efficacy, PK, and Immunogenicity of AZD0901 as Monotherapy and in Combination With Anti-cancer Agents in Participants With Advanced Solid Tumours Expressing Claudin 18.2",
       "Additional notes": "Neoadjuvant/adjuvant chemo allowed if progressed \n≥ 6 months since last dose.\n",
       "Tissue Requirements": "Pre-screen: needs archival ( ≤ 24 months) or fresh tissue ",
@@ -3638,6 +3638,36 @@
         "Trial Name": "SNV1521-102",
         "change": "modified",
         "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "ABLATE (radiation)",
+        "change": "added",
+        "timestamp": "2026-11-30T14:05:02"
+      },
+      {
+        "Trial Name": "ADOPT\n",
+        "change": "added",
+        "timestamp": "2026-11-30T14:05:02"
+      },
+      {
+        "Trial Name": "HPB Banking Protocol",
+        "change": "added",
+        "timestamp": "2026-11-30T14:05:02"
+      },
+      {
+        "Trial Name": "WATCH-PC",
+        "change": "added",
+        "timestamp": "2026-11-30T14:05:02"
+      },
+      {
+        "Trial Name": "PEGASUS",
+        "change": "added",
+        "timestamp": "2026-11-30T14:05:02"
+      },
+      {
+        "Trial Name": "CLARITY-PanTumour01",
+        "change": "added",
+        "timestamp": "2026-11-30T14:05:02"
       }
     ],
     "HCC": [
