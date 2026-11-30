@@ -1188,7 +1188,7 @@
       "Contacts": "Site PI: \nDr. Erica Tsang\nErica.Tsang@uhn.ca\n416-946-2000 x 4853\n\nStudy Coordinator: \nThakshi Selvakumarasingam\nThakshi.Selvakumarasingam@uhn.ca",
       "NCT number": "NCT07756281",
       "Study status": "Active",
-      "Schema image": null,
+      "Schema image": "NCT07756281.png",
       "Key criteria (for PDF)": "1L maintenance, 2L, or 3L for PDAC or pancreatic acinar carcinoma who have previously received FOLFIRINOX or cisplatin/gemcitabine (unless ineligible/intolerant).\n\nAt least two participants enrolled in each dose escalation cohort must have an activating KRAS mutation and a known or suspected pathogenic deleterious germline or somatic mutation in BRCA1, BRCA2, PALB2, RAD51C, RAD51D, or BARD1, identified by local assay. Participants without a specific HRR-related mutation must have a documented activating KRAS mutation to be eligible.",
       "PI contact (for PDF)": "erica.tsang@uhn.ca"
     }
@@ -2923,6 +2923,11 @@
         "Trial Name": "SNV1521-102",
         "change": "modified",
         "timestamp": "2026-11-26T15:45:05"
+      },
+      {
+        "Trial Name": "SNV1521-102",
+        "change": "modified",
+        "timestamp": "2026-11-30T09:40:43"
       }
     ],
     "HCC": [
