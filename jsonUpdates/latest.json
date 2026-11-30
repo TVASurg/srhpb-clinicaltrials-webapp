@@ -727,7 +727,7 @@
   ],
   "CCA": [
     {
-      "Disease Setting": "1st line",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "Destiny-BTC01",
       "Full title": "DESTINY-Biliary Tract Cancer-01: A Phase 3 Study of Trastuzumab Deruxtecan (T-DXd) and Rilvegostomig Versus Standard-of-Care Gemcitabine, Cisplatin, and Durvalumab for First Line Locally Advanced or Metastatic HER2-expressing Biliary Tract Cancer",
       "Additional notes": null,
@@ -743,7 +743,7 @@
       "PI contact (for PDF)": "erica.tsang@uhn.ca "
     },
     {
-      "Disease Setting": "1st line",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "D702NC00001 (ARTEMIDE-Biliary02)",
       "Full title": "\nPhase III Study of Rilvegostomig or Durvalumab in Combination with Chemotherapy as First-line Treatment of Advanced BTC",
       "Additional notes": null,
@@ -759,7 +759,7 @@
       "PI contact (for PDF)": "arndt.vogel@uhn.ca "
     },
     {
-      "Disease Setting": "1st line",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "HERIZON-BTC-302 (Sponsor: Jazz pharma)",
       "Full title": "An Open-label Randomized Trial of the Efficacy and Safety of Zanidatamab With Standard-of-care Therapy Against Standard-of-care Therapy Alone for Advanced HER2-positive Biliary Tract Cancer",
       "Additional notes": "Patient must be randomized before starting C3. ",
@@ -775,7 +775,7 @@
       "PI contact (for PDF)": "arndt.vogel@uhn.ca "
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "SURF-431",
       "Full title": "A Multicenter, Open-label, First-in-Human Study of TYRA-430 in Advanced Hepatocellular Carcinoma and Other Solid Tumors with Activating FGF/FGFR pathway aberrations",
       "Additional notes": null,
@@ -823,7 +823,7 @@
       "PI contact (for PDF)": "arndt.vogel@uhn.ca"
     },
     {
-      "Disease Setting": "2nd or later lines",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Name": "BLUESTAR (D6900C00001)",
       "Full title": "A Phase I/IIa Multi-center, Open-label Master Protocol Dose Escalation and Expansion Study of AZD8205 as Monotherapy and in Combination with Anticancer Agents in Participants with Advanced Solid Tumors (BLUESTAR) ",
       "Additional notes": "Status: GI cohort is currently closed to accrual. \n\nMandatory pre-screening phase for all consenting patients in Parts A and B.\n\nMust have received at least 1 line but no more than 2 prior systemic lines of therapy for metastatic/relapsed disease.\nSub-study 2 will evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics, and antitumor activity of AZD8205 when given in combination with rilvegostomig (AZD2936) in participants with B7-H4 expressing advanced tumors. Part A (dose escalation) will evaluate the safety and tolerability of AZD8205 in combination with rilvegostomig (anti-TIGIT/anti-PD-1) in participants with positive levels of B7-H4 tumor expression to determine a maximum tolerated dose (MTD) and/or recommended Phase 2 dose (RP2D).",
@@ -855,7 +855,7 @@
       "PI contact (for PDF)": "chaya.shwaartz@uhn.ca"
     },
     {
-      "Disease Setting": "Any line ",
+      "Disease Setting": "Any Line",
       "Trial Name": "INEX RT P",
       "Full title": "INEX RT P – Prospective Study on Inhale and Exhale Breath Holds to Improve the Therapeutic Ratio in Upper Abdominal Cancers treated with SBRT",
       "Additional notes": "The INEX RT P study is a prospective cohort study that will enroll 15 patients with primary or metastatic upper abdominal cancers undergoing stereotactic body radiotherapy (SBRT). The study aims to determine whether alternating between inhale and exhale breath-hold positions during the same course of radiation treatment can improve the therapeutic ratio by increasing radiation dose to the tumor while maintaining or reducing dose to nearby critical organs at risk. Participants will undergo both inhale and exhale breath-hold simulation scans, and treatment fractions will be delivered using a combination of these breath-hold phases based on anatomical and dosimetric advantages. The investigators hypothesize that this approach can increase target dose by at least 10% compared with the current standard of using a single breath-hold phase, while preserving normal tissue protection and potentially improving treatment outcomes.",
@@ -4340,6 +4340,36 @@
         "Trial Name": "CAN-PREFER",
         "change": "modified",
         "timestamp": "2026-11-11T12:16:30"
+      },
+      {
+        "Trial Name": "Destiny-BTC01",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:48:21"
+      },
+      {
+        "Trial Name": "D702NC00001 (ARTEMIDE-Biliary02)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:48:21"
+      },
+      {
+        "Trial Name": "HERIZON-BTC-302 (Sponsor: Jazz pharma)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:48:21"
+      },
+      {
+        "Trial Name": "SURF-431",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:48:21"
+      },
+      {
+        "Trial Name": "BLUESTAR (D6900C00001)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:48:21"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:48:21"
       }
     ],
     "Preactivation": [
