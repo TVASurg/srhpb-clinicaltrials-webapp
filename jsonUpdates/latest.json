@@ -145,7 +145,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
     {
-      "Disease Setting": "Non-therapeutic",
+      "Disease Setting": "Non-Therapeutic",
       "Trial Name": "ANCORA",
       "Full title": "Anal and colorectal Cancer Prospective Repository and Clinical Annotation ",
       "Additional notes": "Prospective collection of clinical data, bloods, stool, and tissue ",
@@ -5576,6 +5576,11 @@
         "Trial Name": "INEX RT P",
         "change": "modified",
         "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "ANCORA",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:33:03"
       }
     ],
     "GE": [
