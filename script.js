@@ -28,7 +28,7 @@ function initAllData() {
             gastroesophageal_master["additionalNotes"].push(row["Additional notes"]);
             gastroesophageal_master["tissueRequirements"].push(row["Tissue Requirements"]);
             gastroesophageal_master["arms"].push(row["Trial Intervention/Arms"]);
-            gastroesophageal_master["keyCriteria"].push(row["Eligibility "]);
+            gastroesophageal_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             gastroesophageal_master["contact"].push(row["Contacts"]);
             gastroesophageal_master["NCT"].push(row["NCT number"]);
             gastroesophageal_master["status"].push(row["Study status"]);
@@ -42,7 +42,7 @@ function initAllData() {
             gastroesophageal_master["additionalNotes"].push(row["Additional notes"]);
             gastroesophageal_master["tissueRequirements"].push(row["Tissue Requirements"]);
             gastroesophageal_master["arms"].push(row["Trial Intervention/Arms"]);
-            gastroesophageal_master["keyCriteria"].push(row["Eligibility "]);
+            gastroesophageal_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             gastroesophageal_master["contact"].push(row["Contacts"]);
             gastroesophageal_master["NCT"].push(row["NCT number"]);
             gastroesophageal_master["status"].push(row["Study status"]);
@@ -67,7 +67,7 @@ function initAllData() {
             liver_HCC_master["additionalNotes"].push(row["Additional notes"]);
             liver_HCC_master["tissueRequirements"].push(row["Tissue Requirements"]);
             liver_HCC_master["arms"].push(row["Trial Intervention/Arms"]);
-            liver_HCC_master["keyCriteria"].push(row["Eligibility "]);
+            liver_HCC_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             liver_HCC_master["contact"].push(row["Contacts"]);
             liver_HCC_master["NCT"].push(row["NCT number"]);
             liver_HCC_master["status"].push(row["Study status"]);
@@ -91,7 +91,7 @@ function initAllData() {
             pancreas_master["additionalNotes"].push(row["Additional notes"]);
             pancreas_master["tissueRequirements"].push(row["Tissue Requirements"]);
             pancreas_master["arms"].push(row["Trial Intervention/Arms"]);
-            pancreas_master["keyCriteria"].push(row["Eligibility "]);
+            pancreas_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             pancreas_master["contact"].push(row["Contacts"]);
             pancreas_master["NCT"].push(row["NCT number"]);
             pancreas_master["status"].push(row["Study status"]);
@@ -116,7 +116,7 @@ function initAllData() {
             biliary_CCA_master["additionalNotes"].push(row["Additional notes"]);
             biliary_CCA_master["tissueRequirements"].push(row["Tissue Requirements"]);
             biliary_CCA_master["arms"].push(row["Trial Intervention/Arms"]);
-            biliary_CCA_master["keyCriteria"].push(row["Eligibility "]);
+            biliary_CCA_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             biliary_CCA_master["contact"].push(row["Contacts"]);
             biliary_CCA_master["NCT"].push(row["NCT number"]);
             biliary_CCA_master["status"].push(row["Study status"]);
@@ -141,7 +141,7 @@ function initAllData() {
             colorectal_master["additionalNotes"].push(row["Additional notes"]);
             colorectal_master["tissueRequirements"].push(row["Tissue Requirements"]);
             colorectal_master["arms"].push(row["Trial Intervention/Arms"]);
-            colorectal_master["keyCriteria"].push(row["Eligibility "]);
+            colorectal_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             colorectal_master["contact"].push(row["Contacts"]);
             colorectal_master["NCT"].push(row["NCT number"]);
             colorectal_master["status"].push(row["Study status"]);
@@ -166,7 +166,7 @@ function initAllData() {
             pNET_master["additionalNotes"].push(row["Additional notes"]);
             pNET_master["tissueRequirements"].push(row["Tissue Requirements"]);
             pNET_master["arms"].push(row["Trial Intervention/Arms"]);
-            pNET_master["keyCriteria"].push(row["Eligibility "]);
+            pNET_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             pNET_master["contact"].push(row["Contacts"]);
             pNET_master["NCT"].push(row["NCT number"]);
             pNET_master["status"].push(row["Study status"]);
@@ -192,7 +192,7 @@ function initAllData() {
             closed_master["additionalNotes"].push(row["Additional notes"]);
             closed_master["tissueRequirements"].push(row["Tissue Requirements"]);
             closed_master["arms"].push(row["Trial Intervention/Arms"]);
-            closed_master["keyCriteria"].push(row["Eligibility "]);
+            closed_master["keyCriteria"].push(row["Key Eligibility Criteria"]);
             closed_master["contact"].push(row["Contacts"]);
             closed_master["NCT"].push(row["NCT number"]);
             closed_master["status"].push(row["Study status"]);
@@ -2055,10 +2055,10 @@ function displayFullTimeline()
 
      
   timelineHeaderHTML += `<div class="btn-group" role="group" data-bs-theme="pdac">
-          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">Resectable</button>
-          <button type="button" class="btn px-0 btn-outline-custom pe-none">Locally advanced unresectable</button>
-          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">Any line</button>
-          <button type="button" class="btn px-0 btn-outline-custom pe-none">Any line <br/> advanced</button>
+          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">Adjuvant</button>
+          <button type="button" class="btn px-0 btn-outline-custom pe-none">Locally Advanced</button>
+          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">Any Line</button>
+          <button type="button" class="btn px-0 btn-outline-custom pe-none">Any Line <br/> advanced</button>
           <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">1L</button>
           <button type="button" class="btn px-0 btn-outline-custom pe-none">2L</button>
           <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">2L+</button>
@@ -2107,13 +2107,13 @@ function displayFullTimeline()
     });
     
     switch (pancreas_master.setting[i]) {
-      case "Resectable":
+      case "Adjuvant":
         timelineMaster.setting_1.push(tempTrialArray);
         break;
-      case "Locally Advanced Unresectable":
+      case "Locally Advanced":
         timelineMaster.setting_2.push(tempTrialArray);
         break;
-      case "Any line":
+      case "Any Line":
         timelineMaster.setting_3.push(tempTrialArray);
         break;
       case "Any Line Advanced":
@@ -2122,10 +2122,10 @@ function displayFullTimeline()
       case "1L Metastatic":
         timelineMaster.setting_5.push(tempTrialArray);
         break;
-      case "2L Only Metastatic":
+      case "2L Metastatic":
         timelineMaster.setting_6.push(tempTrialArray);
         break;
-      case "2L Metastatic+":
+      case "2L+ Metastatic":
         timelineMaster.setting_7.push(tempTrialArray);
         break;
       case "Non-Therapeutic":
