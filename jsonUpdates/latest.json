@@ -1,7 +1,7 @@
 {
   "CRC": [
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "D798VC00001 (CANTOR)",
       "Full title": "A Phase II, Open-label, Multicenter, Master Protocol to Evaluate the Safety and Efficacy of Novel Study Interventions and Combinations in Participants With Colorectal Cancer (CANTOR).",
       "Additional notes": null,
@@ -17,7 +17,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "WO42758 (INTRINSIC)",
       "Full title": "A Phase I/Ib Global, Multicenter, Open-label Umbrella Study Evaluating the Safety and Efficacy of Targeted Therapies in Subpopulations of Patients With Metastatic Colorectal Cancer (INTRINSIC).",
       "Additional notes": null,
@@ -33,7 +33,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
-      "Disease Setting": "2nd line ",
+      "Disease Setting": "2L Metastatic",
       "Trial Name": "BOLD-100-001 (TRIO039)",
       "Full title": "A Phase 1b/2a Dose Escalation Study of BOLD-100 in Combination With FOLFOX Chemotherapy in Patients With Advanced Solid Tumours.",
       "Additional notes": null,
@@ -49,7 +49,7 @@
       "PI contact (for PDF)": "elena.elimova@uhn.ca"
     },
     {
-      "Disease Setting": "2nd line ",
+      "Disease Setting": "2L+ Metastatic",
       "Trial Name": "GSK223675 ",
       "Full title": "A Phase 1b/2, Multicenter, Open-label Study to Evaluate the Efficacy and Safety of GSK5764227 Alone and in Combination in Participants With Previously Treated Advanced Unresectable or Metastatic Gastrointestinal Solid Tumors.",
       "Additional notes": "CRC-A: Closed to enrollment",
@@ -65,7 +65,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "ONO-4578-10",
       "Full title": "A Randomized, Open Label, Multicenter, Phase 2 Study to Evaluate the Safety and Efficacy of Two Dose Levels of ONO-4578 With Opdivo® in Combination With mFOLFOX6 and Bevacizumab Versus Standard of Care for First-line Treatment of Non-MSI-H/dMMR, PD-L1 Positive Advanced Colorectal Cancer.",
       "Additional notes": null,
@@ -81,7 +81,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "MYTHIC",
       "Full title": "Phase 1/1b Study of the Safety, Pharmacokinetics, Pharmacodynamics and Preliminary Clinical Activity of lunresertib Alone or in Combination with RP-3500 or Debio 0123 in Patients with Advanced Solid Tumors (MYTHIC Study)",
       "Additional notes": "This is a Phase 1/1b, multi-center, open-label study to evaluate the safety, tolerability, PK,\npharmacodynamics, and preliminary efficacy of lunresertib in combination with Debio 0123, a WEE1 kinase inhibitor. The module will be conducted in 2 parts (4a and 4b): dose escalation (Module 4a) in patients with advanced solid tumors harboring either CCNE1 amplification or a deleterious mutation in either FBXW7 or PPP2R1A.\n\nThe study is no longer testing combination of lunresertib and RP-3500 on participants. ",
@@ -97,7 +97,7 @@
       "PI contact (for PDF)": "Stephanie.Lheureux@uhn.ca"
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "61186372GIC2002 (OrigAMI-1)",
       "Full title": "A Phase 1b/2, Open-Label Study of Amivantamab Monotherapy and in Addition to Standard-of-Care Chemotherapy in Participants with Advanced or Metastatic Colorectal Cancer.",
       "Additional notes": "Only Cohort F is available at this time: Amivantamab (subcutaneous) + mFOLFOX6 for 1L right-sided mCRC",
@@ -113,7 +113,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "MK1084-012 (KANDLELIT-012)",
       "Full title": "A Phase 3, Randomized, Open-label, Multicenter Clinical Study to Evaluate \nthe Safety and Efficacy of MK-1084, Cetuximab, and mFOLFOX6 versus mFOLFOX6 With  or Without Bevacizumab as First-line Treatment of Participants With KRAS G12C-mutant, Locally Advanced Unresectable or Metastatic Colorectal Cancer (KANDLELIT-012)",
       "Additional notes": "For individuals at least 18 years of age with treatment-naïve KRAS G12C-mutant pMMR/non-MSI-H locally advanced unresectable or metastatic colorectal cancer. To compare MK-1084, cetuximab, and \nmFOLFOX6 versus mFOLFOX6 with or without bevacizumab.",
@@ -129,7 +129,7 @@
       "PI contact (for PDF)": "Lucy.Ma@uhn.ca"
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "C6461003",
       "Full title": "An interventional, Phase 3, double-blind, randomized study to evaluate the efficacy and safety of PF-08634404 in combination with chemotherapy versus Bevacizumab in combination with chemotherapy in treatment-naïve participants with metastatic colorectal cancer",
       "Additional notes": "This global Phase 3 study is being performed to evaluate whether PF-08634404 when combined with mFOLFOX6 chemotherapy is superior to bevacizumab in combination with mFOLFOX6 in prolonging progression-free survival (PFS) and overall survival (OS) in participants with 1L mCRC.\n\nPrimary Objectives:\n-To demonstrate that PF-08634404 + mFOLFOX6 (experimental arm) is superior to bevacizumab\n+ mFOLFOX6 (control arm) in prolonging PFS\n-To demonstrate that PF-08634404 + mFOLFOX6 (experimental arm) is superior to bevacizumab\n+ mFOLFOX6 (control arm) in prolonging OS.\n\nSecondary Objectives:\n-To evaluate the efficacy of PF-08634404 + mFOLFOX6 and bevacizumab + mFOLFOX6 as measured by PFS by investigator, ORR, DOR, and PFS2\n-To evaluate safety and tolerability of PF-08634404 + mFOLFOX6 and bevacizumab + mFOLFOX6\n-To evaluate PK of PF-08634404 when administered in combination with mFOLFOX6\n-To evaluate the immunogenicity of PF-08634404 when administered in combination with mFOLFOX6\n-To evaluate PROs of PF-08634404 + mFOLFOX6 and bevacizumab + mFOLFOX6",
@@ -145,7 +145,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca "
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Non-therapeutic",
       "Trial Name": "ANCORA",
       "Full title": "Anal and colorectal Cancer Prospective Repository and Clinical Annotation ",
       "Additional notes": "Prospective collection of clinical data, bloods, stool, and tissue ",
@@ -161,7 +161,7 @@
       "PI contact (for PDF)": "enrique.sanzgarcia@uhn.ca"
     },
     {
-      "Disease Setting": "Any line",
+      "Disease Setting": "Any Line",
       "Trial Name": "ULTRAS",
       "Full title": "Ultra-high dose radiation for Liver metastasis using MR-guided TReatment with stereotactic  Ablative Single-fraction (ULTRAS): phase III randomized controlled trial",
       "Additional notes": "Liver metastases from-Histologically confirmed malignancy (colorectal adenocarcinoma, pancreatic adenocarcinoma, gastric adenocarcinoma, head and neck SCC, cervix SCC, skin SCC and NSCLC) with metastatic liver disease detected on imaging. Biopsy of metastasis is preferred, but not mandatory. For those with liver metastases not amenable to surgical \nmetastasectomy, local therapies such as SBRT is considered.\n\nThe purpose of this study is to compare ultra-high dose radiation and high dose radiation using magnetic resonance (MR) guided single-fraction radiation. This means giving a very strong dose of radiation in just one session, guided by a special type of imaging called magnetic resonance imaging (MRI). The use of an ultra-high or high dose of radiation could shrink or stabilize your cancer. Radiation treatment will be delivered on the Magnetic Resonance Linear Accelerator (MRL). The MRL is a radiation treatment machine that allows for greater precision of radiotherapy for cancer treatment.\nThis study has 2 study groups- Group1 and Group 2, Participants will be Randomised by computer in either of the Group.\nGroup 1 will receive 38 Gy single fraction SBRT to Liver metastases and Group 2 will receive 27Gy/single fraction SBRT.\nQuestionnaires about quality of life will be administered -Prior to treatment, at months 1,3,6,12 and 24 months post treatment. Follow up will be done at months 1,3,6,12, 18 and 24 months post treatment. MRI and or CT abdomen (SOC) required prior to treatment (<8week) and on 3, 6,12,18,24 months post SBRT.\nThere is optional part of the study also- Researchers are trying to learn more about cancer and other health problems using blood samples. Researchers would like to see if there are changes in the blood that are associated with the radiation treatment used in this study. This will be done by analyzing the blood samples in a research laboratory at Sunnybrook Health Sciences Centre. Any remaining blood samples from the known future research will be stored. About 30- 40 ml blood will be collected prior to study, at 1 month and 3 months post RT, at the time of progression or recurrence.",
@@ -177,7 +177,7 @@
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
     {
-      "Disease Setting": "Localized",
+      "Disease Setting": "Locally Advanced",
       "Trial Name": "MAESTRO",
       "Full title": "MR-Adaptive Radiation therapy for Anal Cancer with EScalated-Treatment in a Risk-Optimized \napproach (MAESTRO): Phase II trial",
       "Additional notes": "The purpose of this study is to determine the benefit of MR-adaptive radiotherapy combined with a risk stratified dose of radiation in patients with Anal Squamous Cell Carcinoma. Using Magnetic Resonance Imaging (MRI), we can deliver radiation therapy with greater precision to treat your cancer, by improving its visibility. The radiation treatment machine guides therapy, allowing the radiation treatment to be targeted to the cancer within the anus. This is called MR-adaptive radiotherapy. A new machine called a Magnetic Resonance Linear Accelerator (MRL) can be used to give this treatment. 80 patients across all sites (8 low risk, 24 standard risk, 24 intermediate risk, 24 high risk as per protocol). Treatment will be completed in two phases. All patients will receive 15 fractions of \ntreatment in an initial phase, while a boost phase will deliver a personalized dose based \non your pre-defined risk group. A boost phase refers to a specific part of the treatment \nplan where a higher dose of radiation is delivered to a localized area within a tumor. \nThis is done after the initial round of radiation therapy, which delivers a standard or \nmoderate dose of radiation to the entire tumor. The purpose of the boost phase is to \ntarget the remaining or more resistant cancer cells within the tumor that might not have \nresponded as well to the initial rounds of radiation.\nThe personalized dose is not standard of care. The risk groups are as follows-\nLow risk, Standard risk, Intermediate risk, High risk.\nRisk group is determined by your tumor’s size, category, and HPV/HIV status. \nPretreatment- History and physical examination\n• Digital rectal examination and/or endoscopic evaluation – the insertion of a small \ncamera-like device into the anal canal to observe the presence of cancer.\n• Routine blood work (including HIV test - positive test results will be reported to \nlocal health authorities)\n• Imaging scans to assess the cancer, including:\no MRI (Magnetic Resonance Imaging\no CT (Computer Tomography) scan\no PET-CT scan\n• Pregnancy test (if applicable)\n• Biopsy: A small amount of tissue is taken from the tumor for laboratory testing.\nThis biopsy test is mandatory and will be used to diagnose the cancer.\n• HPV test: A swab of the anal lining to look for abnormal cells\n• Baseline symptom review\n• Questionnaires: Participants will be asked questions about their activity level and well-being. \nDuring Treatment\nParticipant will come to the center first for a planning CT and MRI simulation scans, \nthen come back within 2-3 weeks to start the treatment.\nThe total dose of radiation will be based on under which risk group participant tumor comes in. The total dose of radiotherapy you receive is based on the risk level:\n• Low risk group will receive a lower total dose (20 fractions) and radiotherapy \nwill be completed in 4 weeks.\n• Standard risk group will receive the standard dose (25 fractions) and \nradiotherapy will be completed in 5 weeks.\n• Intermediate risk group will receive a total higher dose (30 fractions) and \nradiotherapy will be completed in 6 weeks.\n• High risk group will receive a total higher dose (35 fractions) and radiotherapy \nwill be completed in 7 weeks.\nFollow-up-After the end of the radiation treatment, follow-up assessments and questionnaires will take place every 3 months for 2 years, and every 6 months for up to 5 years.",
@@ -193,7 +193,7 @@
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "INCA033890-303",
       "Full title": "A Randomized, Double-Blind, Phase 3 Study of Standard-of-Care Chemotherapy and Bevacizumab With or Without INCA33890 in the First-Line Treatment of Metastatic Microsatellite Stable Colorectal Cancer",
       "Additional notes": ">12 monthsfrom completing\nadjuvant therapy to recurrence;\nMSI-H/BRAF V600E excluded",
@@ -209,7 +209,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
-      "Disease Setting": "1st line ",
+      "Disease Setting": "1L Metastatic",
       "Trial Name": "M24-533",
       "Full title": "A Phase 2, Open-Label, Randomized, Master Protocol Study to Evaluate Safety and Efficacy of Multiple Treatment Combinations With Telisotuzumab Adizutecan in Subjects With Metastatic Colorectal Cancer",
       "Additional notes": "No RAS/RAF mutation",
@@ -225,7 +225,7 @@
       "PI contact (for PDF)": "eric.chen@uhn.ca"
     },
     {
-      "Disease Setting": "Any line ",
+      "Disease Setting": "Any Line",
       "Trial Name": "INEX RT P",
       "Full title": "INEX RT P – Prospective Study on Inhale and Exhale Breath Holds to Improve the Therapeutic Ratio in Upper Abdominal Cancers treated with SBRT",
       "Additional notes": "The INEX RT P study is a prospective cohort study that will enroll 15 patients with primary or metastatic upper abdominal cancers undergoing stereotactic body radiotherapy (SBRT). The study aims to determine whether alternating between inhale and exhale breath-hold positions during the same course of radiation treatment can improve the therapeutic ratio by increasing radiation dose to the tumor while maintaining or reducing dose to nearby critical organs at risk. Participants will undergo both inhale and exhale breath-hold simulation scans, and treatment fractions will be delivered using a combination of these breath-hold phases based on anatomical and dosimetric advantages. The investigators hypothesize that this approach can increase target dose by at least 10% compared with the current standard of using a single breath-hold phase, while preserving normal tissue protection and potentially improving treatment outcomes.",
@@ -5435,6 +5435,81 @@
         "Trial Name": "INEX RT P",
         "change": "modified",
         "timestamp": "2026-11-10T22:27:49"
+      },
+      {
+        "Trial Name": "D798VC00001 (CANTOR)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "WO42758 (INTRINSIC)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "BOLD-100-001 (TRIO039)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "GSK223675 ",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "ONO-4578-10",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "MYTHIC",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "61186372GIC2002 (OrigAMI-1)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "MK1084-012 (KANDLELIT-012)",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "C6461003",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "ANCORA",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "ULTRAS",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "MAESTRO",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "INCA033890-303",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "M24-533",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
+      },
+      {
+        "Trial Name": "INEX RT P",
+        "change": "modified",
+        "timestamp": "2026-11-30T10:02:22"
       }
     ],
     "GE": [
