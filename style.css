@@ -163,6 +163,24 @@ perspective: 1000px;
     width: 100%;
   }
 
+    .btn-outline-custom:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
+  .btn-outline-custom-darker {
+    --bs-btn-bg: color-mix(in srgb, var(--bs-colorectal) 40%, var(--bs-gray-100) 60%);
+    --bs-btn-border-color: #{rgba($white, .25)};
+    width: 100%;
+  }
+
+  .btn-outline-custom-darker:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
   .btn-check:checked + .btn{
     background-color: color-mix(in srgb, var(--bs-colorectal) 70%, var(--bs-gray-500) 30%) !important;
     font-weight: 500;
@@ -197,6 +215,24 @@ perspective: 1000px;
     width: 100%;
   }
 
+  .btn-outline-custom:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
+  .btn-outline-custom-darker {
+    --bs-btn-bg: color-mix(in srgb, var(--bs-gastroesophageal) 40%, var(--bs-gray-100) 60%);
+    --bs-btn-border-color: #{rgba($white, .25)};
+    width: 100%;
+  }
+
+  .btn-outline-custom-darker:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
   .btn-check:checked + .btn{
     background-color: color-mix(in srgb, var(--bs-gastroesophageal) 70%, var(--bs-gray-500) 30%) !important;
     font-weight: 500;
@@ -229,6 +265,24 @@ perspective: 1000px;
     --bs-btn-bg: color-mix(in srgb, var(--bs-hcc) 20%, var(--bs-gray-100) 80%);
     --bs-btn-border-color: #{rgba($white, .25)};
     width: 100%;
+  }
+
+    .btn-outline-custom:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
+  .btn-outline-custom-darker {
+    --bs-btn-bg: color-mix(in srgb, var(--bs-hcc) 40%, var(--bs-gray-100) 60%);
+    --bs-btn-border-color: #{rgba($white, .25)};
+    width: 100%;
+  }
+
+  .btn-outline-custom-darker:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
   }
 
   .btn-check:checked + .btn{
@@ -315,6 +369,24 @@ perspective: 1000px;
     width: 100%;
   }
 
+  .btn-outline-custom:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
+  .btn-outline-custom-darker {
+    --bs-btn-bg: color-mix(in srgb, var(--bs-pnet) 40%, var(--bs-gray-100) 60%);
+    --bs-btn-border-color: #{rgba($white, .25)};
+    width: 100%;
+  }
+
+  .btn-outline-custom-darker:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
   .btn-check:checked + .btn{
     background-color: color-mix(in srgb, var(--bs-pnet) 70%, var(--bs-gray-500) 30%) !important;
     font-weight: 500;
@@ -347,6 +419,24 @@ perspective: 1000px;
     --bs-btn-bg: color-mix(in srgb, var(--bs-btc) 20%, var(--bs-gray-100) 80%);
     --bs-btn-border-color: #{rgba($white, .25)};
     width: 100%;
+  }
+
+    .btn-outline-custom:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
+  }
+
+  .btn-outline-custom-darker {
+    --bs-btn-bg: color-mix(in srgb, var(--bs-btc) 40%, var(--bs-gray-100) 60%);
+    --bs-btn-border-color: #{rgba($white, .25)};
+    width: 100%;
+  }
+
+  .btn-outline-custom-darker:hover {
+    color: var(--bs-btn-color);
+    background-color: var(--bs-btn-bg);
+    border-color: var(--bs-btn-border-color);
   }
 
   .btn-check:checked + .btn{

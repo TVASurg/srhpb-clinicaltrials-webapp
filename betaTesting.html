@@ -74,43 +74,52 @@
         <ul id ="diseaseNav" class="list-unstyled ps-0 flipNavFront">
           
           <li class="fs-5 bg-colorectal ps-2 rounded-top fw-bold border-bottom py-2 mt-1 ps-2" >Colorectal</li>
-          <li class="d-grid mb-1 bg-colorectal rounded-bottom ps-2" > <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#crc-collapse" onclick="clearTrialInfo(); clearUpdateLine();">
-              CRC
-            </button>
+          <li class="d-grid mb-1 bg-colorectal rounded-bottom ps-2" > 
+            
+              <div id="colorectal-0" class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#crc-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">CRC</div>
+              
+              <button class="btn badge text-bg-warning mt-2 me-2 position-absolute end-0 d-none d-lg-block" onclick="displayFullTimeline(colorectal_master)"  data-bs-toggle="modal" data-bs-target="#timelineView">At a glance</button>
+
             <div class="collapse" id="crc-collapse" >
-              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
+              <!-- <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
                 <a role="button" class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(colorectal_master, 'Local')"><li class="rounded diseaseState px-3 mx-2 py-2" >Locally Advanced</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(colorectal_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(colorectal_master, '2L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(colorectal_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(colorectal_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(colorectal_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-therapeutic</li></a>
-              </ul>
+              </ul> -->
             </div>
           </li> 
 
            <li class="fs-5 bg-gastroesophageal ps-2 rounded-top fw-bold border-bottom py-2 mt-2 ps-2" >Gastroesophageal</li>
-          <li class="d-grid mb-1 bg-gastroesophageal rounded-bottom ps-2" > <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#ge-collapse" onclick="clearTrialInfo(); clearUpdateLine();">
-              GE
-            </button>
+          <li class="d-grid bg-gastroesophageal ps-2 rounded-bottom">
+            
+              <div id="ge-0"class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#ge-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">GE</div>
+              
+              <button class="btn badge text-bg-warning mt-2 me-2 position-absolute end-0 d-none d-lg-block" onclick="displayFullTimeline(gastroesophageal_master)"  data-bs-toggle="modal" data-bs-target="#timelineView">At a glance</button>
+
             <div class="collapse" id="ge-collapse" >
-              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
+              <!-- <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
                 <a role="button" class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(gastroesophageal_master, 'Perioperative')"><li class="rounded diseaseState px-3 mx-2 py-2" >Perioperative</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(gastroesophageal_master, 'Locally Advanced')"><li class="rounded diseaseState px-3 mx-2 py-2" >Locally Advanced</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(gastroesophageal_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(gastroesophageal_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(gastroesophageal_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(gastroesophageal_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a>
-              </ul>
+              </ul> -->
             </div>
           </li> 
 
           <li class="fs-5 bg-hcc ps-2 rounded-top fw-bold border-bottom py-2 mt-2 ps-2">Liver</li>
-          <li class="d-grid mb-2 bg-hcc ps-2 rounded-bottom"> <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#hcc-collapse" onclick="clearTrialInfo(); clearUpdateLine();">
-              HCC
-            </button>
+          <li class="d-grid bg-hcc ps-2 rounded-bottom">
+            
+              <div id="hcc-0"class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#hcc-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">HCC</div>
+              
+              <button class="btn badge text-bg-warning mt-2 me-2 position-absolute end-0 d-none d-lg-block" onclick="displayFullTimeline(liver_HCC_master)"  data-bs-toggle="modal" data-bs-target="#timelineView">At a glance</button>
+
             <div class="collapse bg-hcc" id="hcc-collapse">
-              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
+              <!-- <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(liver_HCC_master, 'Pre-transplant')"><li class="rounded diseaseState px-3 mx-2 py-2" >Pre-transplant</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(liver_HCC_master, 'Locally Advanced')"><li class="rounded diseaseState px-3 mx-2 py-2" >Locally Advanced</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(liver_HCC_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
@@ -118,55 +127,56 @@
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(liver_HCC_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(liver_HCC_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(liver_HCC_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a> 
-              </ul>
+              </ul> -->
             </div>
           </li>
           <li class="fs-5 bg-pancreas ps-2 rounded-top fw-bold border-bottom py-2 mt-2 ps-2" >Pancreas</li>
           <li class="d-grid bg-pancreas ps-2">
             
-              <div id="pdac-0"class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#mccain-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">PDAC</div>
+              <div id="pdac-0"class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#pdac-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">PDAC</div>
               <button class="btn badge text-bg-warning mt-2 me-2 position-absolute end-0 d-none d-lg-block" onclick="displayFullTimeline(pancreas_master)"  data-bs-toggle="modal" data-bs-target="#timelineView">At a glance</button>
             
-            <div class="collapse " id="mccain-collapse">
-              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
-                <a id="pdac-1" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Adjuvant')"><li class="rounded diseaseState px-3 mx-2 py-2" >Adjuvant</li></a>
-                <a id="pdac-2" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Locally Advanced')"><li class="rounded diseaseState px-3 mx-2 py-2" >Locally Advanced</li></a>
-                <a id="pdac-5" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
-                <a id="pdac-6" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, '2L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L Metastatic</li></a>
-                <a id="pdac-7" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
-                <a id="pdac-3" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
-                <a id="pdac-8" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a>
+            <div class="collapse " id="pdac-collapse">
+              <!-- <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
+                <a id="pdac-4" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Adjuvant')"><li class="rounded diseaseState px-3 mx-2 py-2" >Adjuvant</li></a>
+                <a id="pdac-5" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Locally Advanced')"><li class="rounded diseaseState px-3 mx-2 py-2" >Locally Advanced</li></a>
+                <a id="pdac-6" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
+                <a id="pdac-8" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, '2L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L Metastatic</li></a>
+                <a id="pdac-9" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
+                <a id="pdac-10" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
+                <a id="pdac-11" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pancreas_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a>
 
-              </ul>
+              </ul> -->
             </div>
           </li>
-          <li class="d-grid bg-pnet ps-2 rounded-bottom"> <button class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#pnet-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">
-              pNET
-            </button>
+
+            <li class="d-grid bg-pnet ps-2 rounded-bottom">
+            
+              <div id="pnet-0"class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#pnet-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">pNET</div>
+              <button class="btn badge text-bg-warning mt-2 me-2 position-absolute end-0 d-none d-lg-block" onclick="displayFullTimeline(pNET_master)"  data-bs-toggle="modal" data-bs-target="#timelineView">At a glance</button>
+
             <div class="collapse " id="pnet-collapse">
-              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
-                
-                <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
-                <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
-                <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
-                <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a>
-
-
-              </ul>
+              <!-- <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
+                <a id="pnet-6" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
+                <a id="pnet-9" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
+                <a id="pnet-10" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
+                <a id="pnet-11" role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(pNET_master, 'Non-Therapeutic')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a>
+              </ul> -->
             </div>
           </li>
           <li class="fs-5 bg-btc ps-2 rounded-top fw-bold border-bottom py-2 mt-2 ps-2">Biliary</li>
-          <li class="d-grid mb-1 bg-btc rounded-bottom ps-2"> <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#cca-collapse" onclick="clearTrialInfo(); clearUpdateLine();">
-              CCA
-            </button>
+          <li class="d-grid bg-btc ps-2 rounded-bottom">
+            
+              <div id="cca-0"class="btn btn-toggle d-inline-flex align-items-center border-0 collapsed fw-semibold" data-bs-toggle="collapse" data-bs-target="#cca-collapse" aria-expanded="false" onclick="clearTrialInfo(); clearUpdateLine();">CCA</div>
+              <button class="btn badge text-bg-warning mt-2 me-2 position-absolute end-0 d-none d-lg-block" onclick="displayFullTimeline(biliary_CCA_master)"  data-bs-toggle="modal" data-bs-target="#timelineView">At a glance</button>
             <div class="collapse" id="cca-collapse">
-              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
+              <!-- <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(biliary_CCA_master, 'Neoadjuvant')"><li class="rounded diseaseState px-3 mx-2 py-2" >Neoadjuvant</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(biliary_CCA_master, '1L Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >1L Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(biliary_CCA_master, '2L+ Metastatic')"><li class="rounded diseaseState px-3 mx-2 py-2" >2L+ Metastatic</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(biliary_CCA_master, 'Any Line')"><li class="rounded diseaseState px-3 mx-2 py-2" >Any Line</li></a>
                 <a role="button"class="text-decoration-none text-gray-900 p-0 m-0" onclick="fillTrialNameBasedOnSetting(biliary_CCA_master, 'Non')"><li class="rounded diseaseState px-3 mx-2 py-2" >Non-Therapeutic</li></a>
-              </ul>
+              </ul> -->
             </div>
           </li>
         </ul>

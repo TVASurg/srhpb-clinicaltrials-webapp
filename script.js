@@ -33,6 +33,8 @@ function initAllData() {
             gastroesophageal_master["NCT"].push(row["NCT number"]);
             gastroesophageal_master["status"].push(row["Study status"]);
             gastroesophageal_master["schema"].push(row["Schema image"]);
+
+            currentDiseaseSettings_master.gastroesophageal_currentSettings.push(row["Disease Setting"]);
             }
             else if (row["Disease Setting"] == null)
             {
@@ -55,10 +57,9 @@ function initAllData() {
              biomarker_master["biomarker"].push(row["Biomarker/unselected"]);
              biomarker_master["keyInCategory"].push(i);
             }
-
           });
 
-      }
+        }
         else if (sheetName === "HCC") {
           rows.forEach((row, i) => {
             liver_HCC_master["names"].push(row["Trial Name"]);
@@ -73,6 +74,7 @@ function initAllData() {
             liver_HCC_master["status"].push(row["Study status"]);
             liver_HCC_master["schema"].push(row["Schema image"]);
 
+            currentDiseaseSettings_master.liver_HCC_currentSettings.push(row["Disease Setting"]);
             if (row["Biomarker/unselected"])
             {
             biomarker_master["categories"].push("HCC");
@@ -98,6 +100,8 @@ function initAllData() {
             //adding in base64 encoded images
             pancreas_master["schema"].push(row["Schema image"]);
 
+            currentDiseaseSettings_master.pancreas_currentSettings.push(row["Disease Setting"]);
+
             if (row["Biomarker/unselected"])
             {
              biomarker_master["categories"].push("PDAC");
@@ -121,6 +125,8 @@ function initAllData() {
             biliary_CCA_master["NCT"].push(row["NCT number"]);
             biliary_CCA_master["status"].push(row["Study status"]);
             biliary_CCA_master["schema"].push(row["Schema image"]);
+
+            currentDiseaseSettings_master.biliary_CCA_currentSettings.push(row["Disease Setting"]);
 
             //if the row["Biomarker"] contains data
             //push the biomarker and name to the biomarker array
@@ -147,6 +153,8 @@ function initAllData() {
             colorectal_master["status"].push(row["Study status"]);
             colorectal_master["schema"].push(row["Schema image"]);
 
+            currentDiseaseSettings_master.colorectal_currentSettings.push(row["Disease Setting"]);
+
             //if the row["Biomarker"] contains data
             //push the biomarker and name to the biomarker array
             if (row["Biomarker/unselected"])
@@ -171,6 +179,8 @@ function initAllData() {
             pNET_master["NCT"].push(row["NCT number"]);
             pNET_master["status"].push(row["Study status"]);
             pNET_master["schema"].push(row["Schema image"]);
+
+            currentDiseaseSettings_master.pNET_currentSettings.push(row["Disease Setting"]);
 
             //if the row["Biomarker"] contains data
             //push the biomarker and name to the biomarker array
@@ -213,7 +223,8 @@ function initAllData() {
         {
 
           rows.forEach((row,i) => {
-          changes.push([sheetName, row["Trial Name"], row.timestamp]);
+            var cleanedName = row["Trial Name"].replaceAll("\n", "");
+          changes.push([sheetName, cleanedName, row.timestamp]);
         });
         } 
 
@@ -232,13 +243,12 @@ function initAllData() {
 
               return acc;
             }, Object.create(null))
-          );
+        );
                 
     })
+    .then(() => fillCollapsableHTML())
     //.catch(err => console.error('Error parsing JSON:', err));
-  
   //hidePreactivations(pancreas_preactivation, "pancreas_preactivation")
-  
   updateModuleVersion();
 }
 
@@ -365,6 +375,108 @@ const preactivation_master = {
 
 const changes = [];
 var latestChanges = {};
+
+const diseaseSettings_master = [
+  "Perioperative",        //1
+  "Pre-transplant",       //2
+  "Neoadjuvant",          //3
+  "Adjuvant",             //4
+  "Locally Advanced",     //5
+  "1L Metastatic",        //6
+  "1L or 2L Metastatic",  //7
+  "2L Metastatic",        //8
+  "2L+ Metastatic",       //9
+  "Any Line",             //10
+  "Non-Therapeutic"       //11
+];
+
+const currentDiseaseSettings_master = {
+  colorectal_currentSettings: [],
+  gastroesophageal_currentSettings: [],
+  liver_HCC_currentSettings: [],
+  pancreas_currentSettings: [],
+  pNET_currentSettings: [],
+  biliary_CCA_currentSettings: []
+}
+
+function fillCollapsableHTML()
+{
+  Object.entries(currentDiseaseSettings_master).forEach(([category, value]) =>
+  {
+    let masterObject = {}; 
+    var lowerCapOrganGroup = "";
+    var collapseGroupID = "";
+    var collapseGroupHTML = "";
+
+    switch (category) {
+      case "colorectal_currentSettings":
+        masterObject = "colorectal_master";
+        lowerCapOrganGroup = "colorectal";
+        collapseGroupID = "crc-collapse";
+        break;
+
+      case "gastroesophageal_currentSettings":
+        masterObject = "gastroesophageal_master";
+        lowerCapOrganGroup = "ge";
+        collapseGroupID = "ge-collapse";
+        break;
+
+      case "liver_HCC_currentSettings":
+        masterObject = "liver_HCC_master";
+        lowerCapOrganGroup = "hcc";
+        collapseGroupID = "hcc-collapse";
+        break;
+
+      case "pancreas_currentSettings":
+        masterObject = "pancreas_master";
+        lowerCapOrganGroup = "pdac";
+        collapseGroupID = "pdac-collapse";
+        break;
+
+      case "pNET_currentSettings":
+        masterObject = "pNET_master";
+        lowerCapOrganGroup = "pnet";
+        collapseGroupID = "pnet-collapse";
+        break;
+
+      case "biliary_CCA_currentSettings":
+        masterObject = "biliary_CCA_master";
+        lowerCapOrganGroup = "cca";
+        collapseGroupID = "cca-collapse";
+        break;
+    
+      default:
+        break;
+    }
+
+    //logic here is similar to the displayFullTimeline() function
+    var uniqueDiseaseSettingsForOrganGroup = new Set([...new Set(value)]);
+    
+    var filteredMasterDiseaseSettings = [];
+    filteredMasterDiseaseSettings = diseaseSettings_master.filter(item => uniqueDiseaseSettingsForOrganGroup.has(item));
+
+    // console.log(category);
+    // console.log(filteredMasterDiseaseSettings);
+
+    for(i=0; i<filteredMasterDiseaseSettings.length;i++)
+    { 
+
+    var specificDiseaseSettingIndex = diseaseSettings_master.findIndex(element => element == filteredMasterDiseaseSettings[i]) + 1;
+
+    collapseGroupHTML += `<ul class="btn-toggle-nav list-unstyled fw-normal pb-1 ps-2">`;
+    collapseGroupHTML += `<a id="` + lowerCapOrganGroup  + `-` + specificDiseaseSettingIndex + `"`;
+    collapseGroupHTML += `role="button" class="text-decoration-none text-gray-900 p-0 m-0"`
+    collapseGroupHTML += ` onclick="fillTrialNameBasedOnSetting(` + masterObject +`, '` + filteredMasterDiseaseSettings[i]  +`')">`
+    collapseGroupHTML += `<li class="rounded diseaseState px-3 mx-2 py-2" >`
+    collapseGroupHTML += filteredMasterDiseaseSettings[i];
+    collapseGroupHTML += `</li></a></ul>`;
+    }
+
+    document.getElementById(collapseGroupID).innerHTML = collapseGroupHTML;
+  }
+  )
+  
+}
 
 function fillBiomarkersHTML()
 {
@@ -1980,7 +2092,6 @@ function displayStudyStatus(studystatus)
 }
 
 function toggleNav()
-
 {
     //default for organ groups
     if(document.getElementById("mainNavInner").classList.contains('active'))
@@ -2039,24 +2150,8 @@ function updateModuleVersion()
 
 }
 
-const diseaseSettings_master = [
-  "Perioperative",
-  "Pre-transplant",
-  "Neoadjuvant",
-  "Adjuvant",
-  "Locally Advanced",
-  "1L Metastatic",
-  "1L or 2L Metastatic",
-  "2L Metastatic",
-  "2L+ Metastatic",
-  "Any Line",
-  "Non-Therapeutic"
-];
-
-
 function displayFullTimeline(masterOrganGroup)
 {
-  
   //finaloutputHTML
   var timelineHeaderHTML = "";
   var timelineOutputHTML = "";
@@ -2067,26 +2162,33 @@ function displayFullTimeline(masterOrganGroup)
   //also determines the category to hone in for latestChanges
   //also determines the data-bs-theme
 
-  var dataBStheme = "";
+  var lowerCapMasterCategory = "";
+  var upperCapMasterCategory = "";
 
   switch (masterOrganGroup) {
     case colorectal_master:
-      dataBStheme = "colorectal";
+      lowerCapMasterCategory = "colorectal";
+      upperCapMasterCategory = "CRC"
       break;
     case gastroesophageal_master:
-      dataBStheme = "ge";
+      lowerCapMasterCategory = "ge";
+      upperCapMasterCategory = "GE"
       break;
     case liver_HCC_master:
-      dataBStheme = "hcc";
+      lowerCapMasterCategory = "hcc";
+      upperCapMasterCategory = "HCC"
       break;
     case pancreas_master:
-      dataBStheme = "pdac";
+      lowerCapMasterCategory = "pdac";
+      upperCapMasterCategory = "PDAC"
       break;
     case pNET_master:
-      dataBStheme = "pnet";
+      lowerCapMasterCategory = "pnet";
+      upperCapMasterCategory = "pNET"
       break;
     case biliary_CCA_master:
-      dataBStheme = "cca";
+      lowerCapMasterCategory = "cca";
+      upperCapMasterCategory = "CCA"
       break;
     default:
       break;
@@ -2103,7 +2205,7 @@ function displayFullTimeline(masterOrganGroup)
   //dynamic header
   //basically pushing the filteredMasterDiseaseSettings into a header button group
   //also adding fancy alterative light/dark colors for better legibility
-  timelineHeaderHTML += `<div class="btn-group me-3" role="group" data-bs-theme="` + dataBStheme + `">`;
+  timelineHeaderHTML += `<div class="btn-group me-3" role="group" data-bs-theme="` + lowerCapMasterCategory + `">`;
   for (i=0; i < filteredMasterDiseaseSettings.length; i++)
   {
     var diseaseSetting = filteredMasterDiseaseSettings[i];
@@ -2138,8 +2240,11 @@ function displayFullTimeline(masterOrganGroup)
     
     latestChanges.forEach(element => {
 
-      if(element[0] == "PDAC" && element[1] == masterOrganGroup.names[i])
+      var cleanedMasterName = masterOrganGroup.names[i].replaceAll("\n", "");
+
+      if(element[0] == upperCapMasterCategory && element[1] == cleanedMasterName)
       {
+  
         var tempDate =  new Date(element[2]).toLocaleDateString(); 
         tempTrialArray.push(tempDate);
       }
@@ -2175,15 +2280,17 @@ function displayFullTimeline(masterOrganGroup)
     var tempSettingHTML = "";
     var emptyButtonHTML = `<button type="button" class="invisible btn px-0 col-1 btn-outline-custom pe-none"></button>`;
     var tempElementArray = timelineMaster[filteredMasterDiseaseSettings[i]];
+    var mainCategoryDropdown = lowerCapMasterCategory + "-0";
+    var filteredMasterDiseaseSettingsIndex = diseaseSettings_master.findIndex(element => element == filteredMasterDiseaseSettings[i]) + 1;
 
     tempElementArray.forEach(element =>{
         
       // console.log(element[1]);
       // console.log(i);
     
-    tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="`+ dataBStheme + `">`;
+    tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="`+ lowerCapMasterCategory + `">`;
     tempSettingHTML += emptyButtonHTML.repeat(i);
-    tempSettingHTML += `<button onclick="pretendToClick(`+ `'`+ dataBStheme + `-`+`1', 'trialName` + element[0] + `')"`;
+    tempSettingHTML += `<button onclick="pretendToClick('` + mainCategoryDropdown + `', '`+ lowerCapMasterCategory + `-`+ filteredMasterDiseaseSettingsIndex +`', 'trialName` + element[0] + `')"`;
     if (i % 2 !==0)//odd
     {
       tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom-darker">`;
@@ -2210,189 +2317,11 @@ function displayFullTimeline(masterOrganGroup)
 
     timelineOutputHTML += tempSettingHTML;
   }
-
-  
-
-  Object.entries(timelineMaster).forEach(([key,value]) => {
-  
-    if(value.length > 0)
-    {
-      var tempSettingHTML = "";
-      var emptyButtonHTML = `<button type="button" class="invisible btn px-0 col-1 btn-outline-custom pe-none"></button>`;
-
-      switch (key) {
-        case "setting_1":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`1', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom-darker">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(7);
-            tempSettingHTML += `</div>`;
-            
-          });
-
-          break;
-        case "setting_2":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(1);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`2', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(6);
-            tempSettingHTML += `</div>`;
-          });
-
-          break;
-        case "setting_3":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(2);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`3', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom-darker">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(5);
-            tempSettingHTML += `</div>`;
-          });
-
-          break;
-        case "setting_4":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(3);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`4', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(4);
-            tempSettingHTML += `</div>`;
-          });
-
-          break;
-        case "setting_5":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(4);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`5', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom-darker">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(3);
-            tempSettingHTML += `</div>`;
-          });
-
-          break;
-        case "setting_6":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(5);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`6', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(2);
-            tempSettingHTML += `</div>`;
-          });
-
-          break;
-        case "setting_7":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(6);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`7', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom-darker">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += emptyButtonHTML.repeat(1);
-            tempSettingHTML += `</div>`;
-          });
-
-          break;
-        case "setting_8":
-          value.forEach(element => {
-            tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="pdac">`;
-            tempSettingHTML += emptyButtonHTML.repeat(7);
-            tempSettingHTML += `<button onclick="pretendToClick(`+ `'pdac-`+`8', 'trialName` + element[0] + `')"`;
-            tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom">`;
-            tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
-            if (element[2] == "Active")
-            {tempSettingHTML += ` bg-success">Active`}
-            else
-            {tempSettingHTML += ` bg-danger">Not Recruiting`}
-            tempSettingHTML += `</span>`;
-            tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
-            tempSettingHTML += element[1];
-            tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
-            tempSettingHTML += `</div>`;
-          });
-          break;
-      
-        default:
-          break;
-      }
-      
-      timelineOutputHTML += tempSettingHTML;
-    }
-  });
-
  
   //for preactivation trials
   (preactivation_master.categories).forEach((value,index) =>
   {
-    if(value = "PDAC")
+    if(value == upperCapMasterCategory)
     {
       timelinePreactivationHTML += `<button type="button" class="btn btn-outline-secondary pe-none">`;
       timelinePreactivationHTML += preactivation_master.names[index];
@@ -2402,6 +2331,7 @@ function displayFullTimeline(masterOrganGroup)
       timelinePreactivationHTML += preactivation_master.setting[index];
       timelinePreactivationHTML += `</button>`;
     }
+    document.getElementById('atAGlancePreactivation').classList.remove("show");
   })
 
   document.getElementById(`timelineHeader`).innerHTML = timelineHeaderHTML;
@@ -2409,12 +2339,12 @@ function displayFullTimeline(masterOrganGroup)
   document.getElementById(`preactivationText`).innerHTML = timelinePreactivationHTML;
 }
 
-function pretendToClick(diseaseSetting, trialID) //disease setting, trialKeyValue
+function pretendToClick(mainCategory, diseaseSetting, trialID) //disease setting, trialKeyValue
 {
 
-  if(document.getElementById("pdac-0").className.includes("collapsed"))
+  if(document.getElementById(mainCategory).className.includes("collapsed"))
   {
-    document.getElementById("pdac-0").click();  
+    document.getElementById(mainCategory).click();  
   }
   
   document.getElementById(diseaseSetting).click();
