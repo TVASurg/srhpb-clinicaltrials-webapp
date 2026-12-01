@@ -2005,7 +2005,6 @@ function clearTrialInfo()
     document.getElementById("trialDetails").innerHTML = "";
 }
 
-
 function scrollToTrialName(scrollTarget)
 {
     //breakpoint lg for bootstrap
@@ -2040,54 +2039,95 @@ function updateModuleVersion()
 
 }
 
-function displayFullTimeline()
+const diseaseSettings_master = [
+  "Perioperative",
+  "Pre-transplant",
+  "Neoadjuvant",
+  "Adjuvant",
+  "Locally Advanced",
+  "1L Metastatic",
+  "1L or 2L Metastatic",
+  "2L Metastatic",
+  "2L+ Metastatic",
+  "Any Line",
+  "Non-Therapeutic"
+];
+
+
+function displayFullTimeline(masterOrganGroup)
 {
+  
+  //finaloutputHTML
+  var timelineHeaderHTML = "";
+  var timelineOutputHTML = "";
+  var timelinePreactivationHTML = "";
+
   //arguments to come in would be which organ group
   //determines which master object to pull
   //also determines the category to hone in for latestChanges
   //also determines the data-bs-theme
 
-  //finaloutputHTML
-  var timelineHeaderHTML = "";
-  var timelineOutputHTML = "";
-  var timelinePreactivationHTML = "";
-  
+  var dataBStheme = "";
 
-     
-  timelineHeaderHTML += `<div class="btn-group" role="group" data-bs-theme="pdac">
-          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">Adjuvant</button>
-          <button type="button" class="btn px-0 btn-outline-custom pe-none">Locally Advanced</button>
-          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">Any Line</button>
-          <button type="button" class="btn px-0 btn-outline-custom pe-none">Any Line <br/> advanced</button>
-          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">1L</button>
-          <button type="button" class="btn px-0 btn-outline-custom pe-none">2L</button>
-          <button type="button" class="btn px-0 btn-outline-custom-darker pe-none">2L+</button>
-          <button type="button" class="btn px-0 btn-outline-custom pe-none">Non<br/>therapeutic</button>
-      </div>`;
-  
-  //this will be the container to put all trials in order of their settings
-  //hopefully these will be standardized?
-  let timelineMaster = {
-        setting_1: [],
-        setting_2: [],
-        setting_3: [],
-        setting_4: [],
-        setting_5: [],
-        setting_6: [],
-        setting_7: [],
-        setting_8: []      
-      };
+  switch (masterOrganGroup) {
+    case colorectal_master:
+      dataBStheme = "colorectal";
+      break;
+    case gastroesophageal_master:
+      dataBStheme = "ge";
+      break;
+    case liver_HCC_master:
+      dataBStheme = "hcc";
+      break;
+    case pancreas_master:
+      dataBStheme = "pdac";
+      break;
+    case pNET_master:
+      dataBStheme = "pnet";
+      break;
+    case biliary_CCA_master:
+      dataBStheme = "cca";
+      break;
+    default:
+      break;
+  }
 
-  for(i = 0; i < pancreas_master.names.length; i++)
+  //first we're setting up a Set, that are the unique entries of the masterOrganGroup.settings
+  //the Set is then used to filter the diseaseSettings_master array, which returns an array that is in a specific order(ie following the diseaseSettings_master order, but without items that don't have trials)
+  var uniqueDiseaseSettingsForOrganGroup = new Set([...new Set(masterOrganGroup.setting)]);
+  var filteredMasterDiseaseSettings = [];
+  filteredMasterDiseaseSettings = diseaseSettings_master.filter(item => uniqueDiseaseSettingsForOrganGroup.has(item));
+  
+  let timelineMaster = {};
+
+  //dynamic header
+  //basically pushing the filteredMasterDiseaseSettings into a header button group
+  //also adding fancy alterative light/dark colors for better legibility
+  timelineHeaderHTML += `<div class="btn-group me-3" role="group" data-bs-theme="` + dataBStheme + `">`;
+  for (i=0; i < filteredMasterDiseaseSettings.length; i++)
+  {
+    var diseaseSetting = filteredMasterDiseaseSettings[i];
+    if (i % 2 !== 0)//odd
+    {
+      timelineHeaderHTML += `<button type="button" class="btn px-0 btn-outline-custom-darker pe-none">`+ diseaseSetting +`</button>`;
+      timelineMaster[diseaseSetting] = [];
+    }else{
+      timelineHeaderHTML += `<button type="button" class="btn px-0 btn-outline-custom pe-none">`+ diseaseSetting +`</button>`;
+      timelineMaster[diseaseSetting] = [];
+    }
+  }
+  timelineHeaderHTML += `</div>`;
+  
+  for(i = 0; i < masterOrganGroup.names.length; i++)
   {
 
     //positionInIndex, name, status, lastUpdated
     var tempTrialArray =[];
 
     tempTrialArray.push(i);
-    tempTrialArray.push(pancreas_master.names[i]);
+    tempTrialArray.push(masterOrganGroup.names[i]);
 
-    if((pancreas_master.status[i].toLowerCase()).includes("active"))
+    if((masterOrganGroup.status[i].toLowerCase()).includes("active"))
     {
       tempTrialArray.push("Active");
     }
@@ -2098,42 +2138,77 @@ function displayFullTimeline()
     
     latestChanges.forEach(element => {
 
-      if(element[0] == "PDAC" && element[1] == pancreas_master.names[i])
+      if(element[0] == "PDAC" && element[1] == masterOrganGroup.names[i])
       {
         var tempDate =  new Date(element[2]).toLocaleDateString(); 
         tempTrialArray.push(tempDate);
       }
       
     });
+
+    Object.entries(timelineMaster).forEach(([key,value]) => { 
+      if(masterOrganGroup.setting[i] == key)
+      {
+        value.push(tempTrialArray);
+      }
+
+    });
+  }
+
+  //console.log(timelineMaster);
+  //to render...
+  
+  //first figure out what a button needs
+  //bstheme
+  //pretendToClickthing
+  //custom or darker
+  //active or not active badge
+  //trial name
+  //updated date
+
+  //then the spacing
+
+  for(i=0; i<filteredMasterDiseaseSettings.length; i++)
+  {
+    var min = 0;
+    var max = filteredMasterDiseaseSettings.length - i -1;
+    var tempSettingHTML = "";
+    var emptyButtonHTML = `<button type="button" class="invisible btn px-0 col-1 btn-outline-custom pe-none"></button>`;
+    var tempElementArray = timelineMaster[filteredMasterDiseaseSettings[i]];
+
+    tempElementArray.forEach(element =>{
+        
+      // console.log(element[1]);
+      // console.log(i);
     
-    switch (pancreas_master.setting[i]) {
-      case "Adjuvant":
-        timelineMaster.setting_1.push(tempTrialArray);
-        break;
-      case "Locally Advanced":
-        timelineMaster.setting_2.push(tempTrialArray);
-        break;
-      case "Any Line":
-        timelineMaster.setting_3.push(tempTrialArray);
-        break;
-      case "Any Line Advanced":
-        timelineMaster.setting_4.push(tempTrialArray);
-        break;
-      case "1L Metastatic":
-        timelineMaster.setting_5.push(tempTrialArray);
-        break;
-      case "2L Metastatic":
-        timelineMaster.setting_6.push(tempTrialArray);
-        break;
-      case "2L+ Metastatic":
-        timelineMaster.setting_7.push(tempTrialArray);
-        break;
-      case "Non-Therapeutic":
-        timelineMaster.setting_8.push(tempTrialArray);
-        break;
-      default:
-        break;
+    tempSettingHTML += `<div class="mt-2 btn-group" role="group" data-bs-theme="`+ dataBStheme + `">`;
+    tempSettingHTML += emptyButtonHTML.repeat(i);
+    tempSettingHTML += `<button onclick="pretendToClick(`+ `'`+ dataBStheme + `-`+`1', 'trialName` + element[0] + `')"`;
+    if (i % 2 !==0)//odd
+    {
+      tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom-darker">`;
     }
+    else
+    {
+      tempSettingHTML += `type="button" class="btn px-0 col-1 btn-outline-custom">`;
+    }
+
+    tempSettingHTML += `<span class="position-absolute mt-3 start-50 translate-middle badge rounded-pill`;
+    if (element[2] == "Active")
+    {tempSettingHTML += ` bg-success">Active`}
+    else
+    {tempSettingHTML += ` bg-danger">Not Recruiting`}
+    tempSettingHTML += `</span>`;
+    tempSettingHTML += `<p class="pt-4 mt-1 small fw-bold"> `;
+    tempSettingHTML += element[1];
+    tempSettingHTML += ` </p><p class="p-0 m-0 small fst-italic">Updated: `+ element[3] + `</p></button>`;
+    tempSettingHTML += emptyButtonHTML.repeat(max);
+    tempSettingHTML += `</div>`;
+
+      
+    })
+
+    timelineOutputHTML += tempSettingHTML;
   }
 
   
