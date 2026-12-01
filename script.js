@@ -1259,7 +1259,7 @@ const columnMap = [
   { header: "Key Criteria", key: "Key criteria (for PDF)" },
   { header: "Contact", key: "PI contact (for PDF)" },
   { header: "NCT", key: "NCT number" },
-  { header: "", key: "Study status" }
+  { header: "", key: "Add to the PDF Community List (Yes/No)?" }
 ];
 
 const pdfOnlyColumnMap = [
@@ -1276,7 +1276,7 @@ const pdfOnlyColumnMap = [
 // Build headers from mapping
 const headers = columnMap.map(col => col.header);
 
-const rowsMain = data.CRC.filter(trial => trial[columnMap[7].key] === "Active").map(trial =>
+const rowsMain = data.CRC.filter(trial => trial[columnMap[7].key] === "Yes").map(trial =>
   columnMap.map((col, colIndex) => {
     let value = trial[col.key] ?? "";
     return value;
@@ -1393,7 +1393,7 @@ const columnMap = [
   { header: "Key Criteria", key: "Key criteria (for PDF)" },
   { header: "Contact", key: "PI contact (for PDF)" },
   { header: "NCT", key: "NCT number" },
-  { header: "", key: "Study status" }
+  { header: "", key: "Add to the PDF Community List (Yes/No)?" }
 ];
 
 const pdfOnlyColumnMap = [
@@ -1410,7 +1410,7 @@ const pdfOnlyColumnMap = [
 // Build headers from mapping
 const headers = columnMap.map(col => col.header);
 
-const rowsMain = data.GE.filter(trial => trial[columnMap[7].key] === "Active").map(trial =>
+const rowsMain = data.GE.filter(trial => trial[columnMap[7].key] === "Yes").map(trial =>
   columnMap.map((col, colIndex) => {
     let value = trial[col.key] ?? "";
     return value;
@@ -1523,7 +1523,7 @@ const columnMap = [
   { header: "Key Criteria", key: "Key criteria (for PDF)" },
   { header: "Contact", key: "PI contact (for PDF)" },
   { header: "NCT", key: "NCT number" },
-  { header: "", key: "Study status" }
+  { header: "", key: "Add to the PDF Community List (Yes/No)?" }
 ];
 
 const pdfOnlyColumnMap = [
@@ -1540,7 +1540,7 @@ const pdfOnlyColumnMap = [
 // Build headers from mapping
 const headers = columnMap.map(col => col.header);
 
-const rowsMain = data.HCC.filter(trial => trial[columnMap[7].key] === "Active").map(trial =>
+const rowsMain = data.HCC.filter(trial => trial[columnMap[7].key] === "Yes").map(trial =>
   columnMap.map((col, colIndex) => {
     let value = trial[col.key] ?? "";
     return value;
@@ -1652,7 +1652,7 @@ const columnMap = [
   { header: "Key Criteria", key: "Key criteria (for PDF)" },
   { header: "Contact", key: "PI contact (for PDF)" },
   { header: "NCT", key: "NCT number" },
-  { header: "", key: "Study status" }
+  { header: "", key: "Add to the PDF Community List (Yes/No)?" }
 ];
 
 const pdfOnlyColumnMap = [
@@ -1669,7 +1669,7 @@ const pdfOnlyColumnMap = [
 // Build headers from mapping
 const headers = columnMap.map(col => col.header);
 
-const rowsMain = data.PDAC.filter(trial => trial[columnMap[7].key] === "Active").map(trial =>
+const rowsMain = data.PDAC.filter(trial => trial[columnMap[7].key] === "Yes").map(trial =>
   columnMap.map((col, colIndex) => {
     let value = trial[col.key] ?? "";
     return value;
@@ -1781,7 +1781,7 @@ const columnMap = [
   { header: "Key Criteria", key: "Key criteria (for PDF)" },
   { header: "Contact", key: "PI contact (for PDF)" },
   { header: "NCT", key: "NCT number" },
-  { header: "", key: "Study status" }
+  { header: "", key: "Add to the PDF Community List (Yes/No)?" }
 ];
 
 const pdfOnlyColumnMap = [
@@ -1798,7 +1798,7 @@ const pdfOnlyColumnMap = [
 // Build headers from mapping
 const headers = columnMap.map(col => col.header);
 
-const rowsMain = data.CCA.filter(trial => trial[columnMap[7].key] === "Active").map(trial =>
+const rowsMain = data.CCA.filter(trial => trial[columnMap[7].key] === "Yes").map(trial =>
   columnMap.map((col, colIndex) => {
     let value = trial[col.key] ?? "";
     return value;
@@ -1912,7 +1912,7 @@ const columnMap = [
   { header: "Key Criteria", key: "Key criteria (for PDF)" },
   { header: "Contact", key: "PI contact (for PDF)" },
   { header: "NCT", key: "NCT number" },
-  { header: "", key: "Study status" }
+  { header: "", key: "Add to the PDF Community List (Yes/No)?" }
 ];
 
 const pdfOnlyColumnMap = [
@@ -1929,7 +1929,7 @@ const pdfOnlyColumnMap = [
 // Build headers from mapping
 const headers = columnMap.map(col => col.header);
 
-const rowsMain = data.pNET.filter(trial => trial[columnMap[7].key] === "Active").map(trial =>
+const rowsMain = data.pNET.filter(trial => trial[columnMap[7].key] === "Yes").map(trial =>
   columnMap.map((col, colIndex) => {
     let value = trial[col.key] ?? "";
     return value;
