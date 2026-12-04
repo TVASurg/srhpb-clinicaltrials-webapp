@@ -383,11 +383,12 @@ const diseaseSettings_master = [
   "Adjuvant",             //4
   "Locally Advanced",     //5
   "1L Metastatic",        //6
-  "1L or 2L Metastatic",  //7
-  "2L Metastatic",        //8
-  "2L+ Metastatic",       //9
-  "Any Line",             //10
-  "Non-Therapeutic"       //11
+  "1L Maintenance/2L+ Metastatic",        //7
+  "1L or 2L Metastatic",  //8
+  "2L Metastatic",        //9
+  "2L+ Metastatic",       //10
+  "Any Line",             //11
+  "Non-Therapeutic"       //12
 ];
 
 const currentDiseaseSettings_master = {
