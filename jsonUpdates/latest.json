@@ -1341,7 +1341,7 @@
       "PI contact (for PDF)": "Michael.Yan@uhn.ca"
     },
     {
-      "Disease Setting": "1L Maintenance/2L+ Metastatic ",
+      "Disease Setting": "1L Maintenance/2L+ Metastatic",
       "Trial Name": "SNV1521-102",
       "Full title": "SNV1521-102: A PHASE 1, OPEN-LABEL, DOSE-ESCALATION STUDY OF SNV1521 IN \nCOMBINATION WITH RAS INHIBITION IN PARTICIPANTS WITH \nLOCALLY ADVANCED UNRESECTABLE OR METASTATIC PANCREATIC \nCANCER",
       "Additional notes": "1L maintenance, 2L or 3L.\n\nDual PARP1 and RAS inhibition for patients with locally advanced unresectable or metastatic pancreatic cancer (PDAC or pancreatic acinar carcinoma) who have received prior treatment with FOLFIRINOX or cisplatin/gemcitabine and a maximum of 2 prior lines of systemic therapy in the neoadjuvant/adjuvant or metastatic setting.",
@@ -3745,6 +3745,11 @@
         "Trial Name": "SNV1521-102",
         "change": "modified",
         "timestamp": "2026-12-04T09:35:53"
+      },
+      {
+        "Trial Name": "SNV1521-102",
+        "change": "modified",
+        "timestamp": "2026-12-04T09:41:13"
       }
     ],
     "HCC": [
