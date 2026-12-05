@@ -1482,7 +1482,7 @@ doc.autoTable({
   },
   willDrawCell: function(data) {
     // Skip all cells in the first column (header + body)
-    if (data.column.index === 0 || data.column.index === 7) {
+    if (data.column.index === 0 || data.column.index > 6) {
       return false; // skip drawing this cell
     }
   },
@@ -1612,7 +1612,7 @@ doc.autoTable({
   },
   willDrawCell: function(data) {
     // Skip all cells in the first column (header + body)
-    if (data.column.index === 0 || data.column.index === 7) {
+    if (data.column.index === 0 || data.column.index > 6) {
       return false; // skip drawing this cell
     }
   },
@@ -1742,7 +1742,7 @@ doc.autoTable({
   },
   willDrawCell: function(data) {
     // Skip all cells in the first column (header + body)
-    if (data.column.index === 0 || data.column.index === 7) {
+    if (data.column.index === 0 || data.column.index > 6) {
       return false; // skip drawing this cell
     }
   },
@@ -1874,7 +1874,7 @@ doc.autoTable({
   },
   willDrawCell: function(data) {
     // Skip all cells in the first column (header + body)
-    if (data.column.index === 0 || data.column.index === 7) {
+    if (data.column.index === 0 || data.column.index > 6) {
       return false; // skip drawing this cell
     }
   },
@@ -2006,7 +2006,7 @@ doc.autoTable({
   },
   willDrawCell: function(data) {
     // Skip all cells in the first column (header + body)
-    if (data.column.index === 0 || data.column.index === 7) {
+    if (data.column.index === 0 || data.column.index > 6) {
       return false; // skip drawing this cell
     }
   },
