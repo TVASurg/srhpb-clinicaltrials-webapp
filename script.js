@@ -1348,7 +1348,7 @@ doc.autoTable({
   willDrawCell: function(data) {
     // Skip all cells in the first column (header + body)
     // Also skip the active/not active column (7)
-    if (data.column.index === 0 || data.column.index === 7) {
+    if (data.column.index === 0 || data.column.index > 6) {
       return false; // skip drawing this cell
     }
     
