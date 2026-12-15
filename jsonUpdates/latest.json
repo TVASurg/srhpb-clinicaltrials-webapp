@@ -280,7 +280,7 @@
       "Tissue Requirements": "Baseline fresh tissue biopsy ",
       "Biomarker/unselected": null,
       "Trial Intervention/Arms": "Arm 1: localized and resectable gastroesophageal adenocarcinoma ",
-      "Key Eligibility Criteria": "\"Chemotherapy-naive patients \nArm 1: \nLocalized GE amenable to curative intent therapy with surgery as standard of care, either with or without induction chemotherapy or chemo radiotherapy\"",
+      "Key Eligibility Criteria": "Chemotherapy-naive patients \nArm 1: \nLocalized GE amenable to curative intent therapy with surgery as standard of care, either with or without induction chemotherapy or chemo radiotherapy",
       "Full Eligibility Criteria ": null,
       "Contacts": "Site PI:\nJonathan Yeung (Arm 1)",
       "NCT number": "NCT04219137",
@@ -298,9 +298,9 @@
       "Tissue Requirements": "Baseline fresh tissue biopsy ",
       "Biomarker/unselected": null,
       "Trial Intervention/Arms": "Arm 2: metastatic/unresectable gastroesophageal adenocarcinoma",
-      "Key Eligibility Criteria": "\"Chemotherapy-naive patients \nArm 2: \nMinimum of 3 x 18G good quality tumour cores at biopsy\nMust have a measurable lesion by RECIST 1.1\nPatients plan to undergo systemic treatment with platinum-based chemotherapy \"",
+      "Key Eligibility Criteria": "Chemotherapy-naive patients \nArm 2: \nMinimum of 3 x 18G good quality tumour cores at biopsy\nMust have a measurable lesion by RECIST 1.1\nPatients plan to undergo systemic treatment with platinum-based chemotherapy ",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nElena Elimova\nelena.elimova@uhn.ca (Arm 2)",
+      "Contacts": "Site PI:\nElena Elimova\nelena.elimova@uhn.ca (Arm 2)\n\nCRC:\nSimer Saini\nSimer.Saini@uhn.ca",
       "NCT number": "NCT04219137",
       "Study status": "Active",
       "Schema image": null,
@@ -8364,6 +8364,11 @@
         "Trial Name": "ULTRAS",
         "change": "modified",
         "timestamp": "2026-11-30T14:36:53"
+      },
+      {
+        "Trial Name": "MOCHA",
+        "change": "modified",
+        "timestamp": "2026-12-15T13:47:41"
       }
     ],
     "pNET": [
