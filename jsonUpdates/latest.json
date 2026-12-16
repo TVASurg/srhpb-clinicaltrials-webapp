@@ -626,9 +626,9 @@
       "Trial Intervention/Arms": "• Arm A: Tremelimumab 300 mg × 2 doses (Q12W), rilvegostomig 750 mg Q3W, and bevacizumab 15 mg/kg Q3W (bevacizumab will not be given in cycles with tremelimumab) \n• Arm B: Rilvegostomig 750 mg Q3W, and bevacizumab 15 mg/kg Q3W \n• Arm C: Atezolizumab 1200 mg Q3W, and bevacizumab 15 mg/kg Q3W",
       "Key Eligibility Criteria": "HCC, no prior systemic therapy. \nNo main portal vein thrombosis (no VP4).\nCP-A.",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nJennifer Knox\njennifer.knox@uhn.ca\n416-946-2000 x 5131\n\nStudy Nurse: \nOchir Gansukh\nOchir.Gansukh@uhn.ca",
+      "Contacts": "Site PI:\nJennifer Knox\njennifer.knox@uhn.ca\n416-946-2000 x 5131\n\nStudy Nurse: \nOchir Gansukh\nOchir.Gansukh@uhn.ca\n\nStudy Coordinator: \nHibaq Mohamed\nhibaq.mohamed2@uhn.ca",
       "NCT number": "NCT06921785",
-      "Study status": "Not Recruiting",
+      "Study status": "Active",
       "Schema image": "NCT06921785.png",
       "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "HCC, not prior systemic therapy. \nNo main portal vein thrombosis.",
@@ -4772,6 +4772,11 @@
         "Trial Name": "GI012 (HELIO-RT)",
         "change": "modified",
         "timestamp": "2026-12-14T13:31:14"
+      },
+      {
+        "Trial Name": "ARTEMIDE HCC01",
+        "change": "modified",
+        "timestamp": "2026-12-16T05:09:04"
       }
     ],
     "Gastroesophageal": [
