@@ -1216,24 +1216,6 @@
     },
     {
       "Disease Setting": "1L Metastatic",
-      "Trial Name": "RMC-6236-303 (RASolute 303)",
-      "Full title": "A Phase 3 Global, Multicenter, Open-label, Randomized, 3-Arm Study of Daraxonrasib Monotherapy or Daraxonrasib Plus Gemcitabine and Nab-paclitaxel versus Gemcitabine and Nab-paclitaxel as a First-Line Treatment for Patients with Metastatic Pancreatic Adenocarcinoma",
-      "Additional notes": "Screening closed on 16Nov2026.  \n\nPhase 3 Study of Daraxonrasib and Daraxonrasib + GnP versus GnP as First-Line Therapy in Patients with Metastatic Pancreatic Adenocarcinoma",
-      "Tissue Requirements": "Archival tissue obtained within 5 years of randomization",
-      "Biomarker/unselected": "RAS (mutant or wild type)",
-      "Trial Intervention/Arms": "Arm A- Daraxonrasib monotherapy\nArm B- Daraxonrasib + gemcitabine and nab-paclitaxel\nArm C- Gemcitabine and nab-paclitaxel",
-      "Key Eligibility Criteria": "Inclusion criteria:\n- ECOG performance status 0 or 1\n- Characteristic: Definitive histologically or cytologically confirmed metastatic pancreatic adenocarcinoma\n- Measurable disease per RECIST 1.1 \n- Initial diagnosis of metastatic disease ≤ 6 weeks prior to informed consent\n- Previously not treated in metastatic setting\n- Documented RAS mutation status either mutant or wild type\n- Confirmed availability of archival tissue within 5 years of randomization\n- Adequate Organ Function: Bone marrow, Hepatic, Renal, and Coagulation\n- Serum albumin ≥ 3 g/dL\n\nExclusion Criteria:\n- Prior Treatment in metastatic setting of pancreatic adenocarcinoma\n- Prior therapy with a MAPK-pathway targeted therapy or RAS targeted vaccine is prohibited\n- Radical or definitive Radiotherapy and palliative radiotherapy given within 2 weeks prior to initiation of study treatment exceeding 25-30 Gy is prohibited\n- Exception: Prior systemic therapy given in neoadjuvant or adjuvant setting in combination with surgical resection at least 6 months prior to diagnosis of metastatic disease is allowed\n- Presence of locally advanced disease without measurable metastatic lesions\n- Other cancers that were diagnosed or treated other than pancreatic adenocarcinoma ≤3 years prior to randomization\n- Exceptions listed in protocol\n- Uncontrolled pleural effusion, pericardial effusion, clinically significant ascites\n- Requiring paracentesis, drainage, or diuretics within 4 weeks prior to randomization\n- Significant cardiovascular disease or cardiac conduction abnormalities\n- History of interstitial pneumonia, pneumonitis, pulmonary fibrosis, radiation pneumonitis, or any ongoing inflammation or active interstitial lung disease within 2 months of randomization\n- Toxicity associated with prior anticancer therapy that has not recovered to Grade ≤ 1\n- Active or uncontrolled viral infections or systemic infections\n- HIV infection, Hepatitis B, Hepatitis C\n- Any conditions that may affect drug absorption or continuation of study trial\n- Refractory nausea/ vomiting, malabsorption, significant bowel resection, inflammatory GI disease\n- Treatment with CYP3A4 inhibitors/inducers or Cyclosporine A\n- Hypersensitivity/allergy or contraindication with study treatments",
-      "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nStudy Nurse: \nStephen Lam\nstephen.lam@uhn.ca",
-      "NCT number": "NCT07491445",
-      "Study status": "Not Recruiting",
-      "Schema image": "NCT07491445.png",
-      "Add to the PDF Community List (Yes/No)?": "Yes",
-      "Key criteria (for PDF)": "RAS mutation status (either mutant or WT). 1L mPDAC, previously untreated in met. setting, diagnosed ≤6 weeks before consent. Availability of archival tissue within 5 years of randomization.",
-      "PI contact (for PDF)": "erica.tsang@uhn.ca "
-    },
-    {
-      "Disease Setting": "1L Metastatic",
       "Trial Name": "PEGASUS",
       "Full title": "Pancreatic Cancer Glucose Assessment and Regulation Study",
       "Additional notes": "This is a prospective cohort study investigating the prevalence of hyperglycemia in participants with metastatic PDAC treated with first-line systemic therapy",
@@ -1285,24 +1267,6 @@
       "Add to the PDF Community List (Yes/No)?": "Yes",
       "Key criteria (for PDF)": "Metastatic liver disease from eligible primary cancers (colorectal, pancreatic, gastric, head and neck, cervical, skin SCC, or NSCLC), with 1-3 liver metastases suitable for MR-guided SBRT, ECOG 0-2, Child-Pugh A liver function, and life expectancy >6 months.",
       "PI contact (for PDF)": "ali.hosni@uhn.ca"
-    },
-    {
-      "Disease Setting": "Adjuvant",
-      "Trial Name": "RMC-6236-304 (RASolute 304)",
-      "Full title": "RASolute 304: A Phase 3 Multicenter, Open-label, Randomized,\n2-Arm Study of Adjuvant Daraxonrasib versus Standard of Care\nObservation Following Completion of Neoadjuvant and/or\nAdjuvant Chemotherapy in Patients with Resected Pancreatic\nDuctal Adenocarcinoma (PDAC)",
-      "Additional notes": "This is a Phase 3, global, randomized, open-label, 2-arm study designed to evaluate whether\ntreatment with daraxonrasib following completion of neoadjuvant and/or adjuvant chemotherapy\nimproves disease-free survival (DFS) compared to observation in patients with resected pancreatic\nductal adenocarcinoma (PDAC). Approximately 500 patients with R0/R1-resected PDAC who received a minimum of 4 months of neoadjuvant and/or adjuvant chemotherapy will be randomized in a 1:1 ratio to receive oral (PO) daraxonrasib 300 mg once daily (QD) or to standard of care observation. Study participation includes 4 periods: Pre-Screening (for determination of RAS mutation status; up to 120 days before randomization); Screening (28 days); Treatment or Observation (2 years); and Follow-up (disease assessment until documented recurrence in patients who remain disease-free after the Treatment or Observation period, survival monitoring every 6 months until death, withdrawal of consentfor further follow-up, loss to follow-up, or study termination). Crossover from standard of care observation (Arm B) to daraxonrasib (Arm A) is not allowed.",
-      "Tissue Requirements": "Documented RAS mutation status by local laboratory or archival tissue, must be submitted for central testing of RAS during pre-screening.",
-      "Biomarker/unselected": "RAS (mutant or wild type)",
-      "Trial Intervention/Arms": "Arm 1: Experimental: Oral tablets of daraxonrasib 300 mg once daily.\nArm 2: SOC Observation: Patients randomized to the comparator control arm will receive SOC observation.",
-      "Key Eligibility Criteria": "Inclusion Criteria:\n\n-At least 18 years old and has provided informed consent.\n-Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n-Histologically confirmed PDAC with successful (R0/R1) curative intent surgical resection and no evidence of recurrent or metastatic disease.\n-Must have received perioperative (neoadjuvant, adjuvant, or a combination of both) multi-agent chemotherapy.\n-Must have completed most recent treatment within the past 12 weeks.\n-Adequate organ function (bone marrow, liver, kidney, coagulation).\n-Documented RAS mutation status.\n-Able to take oral medications.\n\nExclusion Criteria:\n\n-Prior therapy with direct RAS-targeted therapy (eg. degraders and/or inhibitors).\n-Any conditions that may affect the ability to take or absorb study drug.\n-Major surgery within 28 days prior to randomization.\n-Patient is unable or unwilling to comply with protocol-required study visits or procedures.",
-      "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nDr. Erica Tsang\nerica.tsang@uhn.ca\n\nData coordinator:\nMeshanthini Rabindranath\nMeshanthini.Rabindranath@uhn.ca",
-      "NCT number": "NCT07252232",
-      "Study status": "Not Recruiting",
-      "Schema image": null,
-      "Add to the PDF Community List (Yes/No)?": "Yes",
-      "Key criteria (for PDF)": "RAS-mutated PDAC (WT or mutant); R0/R1 resection completed. Minimum of 4 months of neoadjuvant/adjuvant chemotherapy; no evidence of recurrence.",
-      "PI contact (for PDF)": "erica.tsang@uhn.ca"
     },
     {
       "Disease Setting": "Any Line",
@@ -2040,6 +2004,44 @@
       "Add to the PDF Community List (Yes/No)?": null,
       "Key criteria (for PDF)": "MSI-H/dMMR refractory to SOC.",
       "PI contact (for PDF)": "eric.chen@uhn.ca "
+    },
+    {
+      "Organ group": "RMC-6236-303 (RASolute 303)",
+      "Disease Setting": "A Phase 3 Global, Multicenter, Open-label, Randomized, 3-Arm Study of Daraxonrasib Monotherapy or Daraxonrasib Plus Gemcitabine and Nab-paclitaxel versus Gemcitabine and Nab-paclitaxel as a First-Line Treatment for Patients with Metastatic Pancreatic Adenocarcinoma",
+      "Trial Name": "Screening closed on 16Nov2026.  \n\nPhase 3 Study of Daraxonrasib and Daraxonrasib + GnP versus GnP as First-Line Therapy in Patients with Metastatic Pancreatic Adenocarcinoma",
+      "Full title": "Archival tissue obtained within 5 years of randomization",
+      "Additional notes": "RAS (mutant or wild type)",
+      "Tissue Requirements": "Arm A- Daraxonrasib monotherapy\nArm B- Daraxonrasib + gemcitabine and nab-paclitaxel\nArm C- Gemcitabine and nab-paclitaxel",
+      "Biomarker/unselected": "Inclusion criteria:\n- ECOG performance status 0 or 1\n- Characteristic: Definitive histologically or cytologically confirmed metastatic pancreatic adenocarcinoma\n- Measurable disease per RECIST 1.1 \n- Initial diagnosis of metastatic disease ≤ 6 weeks prior to informed consent\n- Previously not treated in metastatic setting\n- Documented RAS mutation status either mutant or wild type\n- Confirmed availability of archival tissue within 5 years of randomization\n- Adequate Organ Function: Bone marrow, Hepatic, Renal, and Coagulation\n- Serum albumin ≥ 3 g/dL\n\nExclusion Criteria:\n- Prior Treatment in metastatic setting of pancreatic adenocarcinoma\n- Prior therapy with a MAPK-pathway targeted therapy or RAS targeted vaccine is prohibited\n- Radical or definitive Radiotherapy and palliative radiotherapy given within 2 weeks prior to initiation of study treatment exceeding 25-30 Gy is prohibited\n- Exception: Prior systemic therapy given in neoadjuvant or adjuvant setting in combination with surgical resection at least 6 months prior to diagnosis of metastatic disease is allowed\n- Presence of locally advanced disease without measurable metastatic lesions\n- Other cancers that were diagnosed or treated other than pancreatic adenocarcinoma ≤3 years prior to randomization\n- Exceptions listed in protocol\n- Uncontrolled pleural effusion, pericardial effusion, clinically significant ascites\n- Requiring paracentesis, drainage, or diuretics within 4 weeks prior to randomization\n- Significant cardiovascular disease or cardiac conduction abnormalities\n- History of interstitial pneumonia, pneumonitis, pulmonary fibrosis, radiation pneumonitis, or any ongoing inflammation or active interstitial lung disease within 2 months of randomization\n- Toxicity associated with prior anticancer therapy that has not recovered to Grade ≤ 1\n- Active or uncontrolled viral infections or systemic infections\n- HIV infection, Hepatitis B, Hepatitis C\n- Any conditions that may affect drug absorption or continuation of study trial\n- Refractory nausea/ vomiting, malabsorption, significant bowel resection, inflammatory GI disease\n- Treatment with CYP3A4 inhibitors/inducers or Cyclosporine A\n- Hypersensitivity/allergy or contraindication with study treatments",
+      "Trial Intervention/Arms": null,
+      "Key Eligibility Criteria": "Site PI:\nErica Tsang\nErica.Tsang@uhn.ca\n\nStudy Nurse: \nStephen Lam\nstephen.lam@uhn.ca",
+      "Full Eligibility Criteria ": "NCT07491445",
+      "Contacts": "Not Recruiting",
+      "NCT number": "NCT07491445.png",
+      "Study Status": "Yes",
+      "Schema Image": "RAS mutation status (either mutant or WT). 1L mPDAC, previously untreated in met. setting, diagnosed ≤6 weeks before consent. Availability of archival tissue within 5 years of randomization.",
+      "Add to the PDF Community List (Yes/No)?": "erica.tsang@uhn.ca ",
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
+    },
+    {
+      "Organ group": "RMC-6236-304 (RASolute 304)",
+      "Disease Setting": "RASolute 304: A Phase 3 Multicenter, Open-label, Randomized,\n2-Arm Study of Adjuvant Daraxonrasib versus Standard of Care\nObservation Following Completion of Neoadjuvant and/or\nAdjuvant Chemotherapy in Patients with Resected Pancreatic\nDuctal Adenocarcinoma (PDAC)",
+      "Trial Name": "This is a Phase 3, global, randomized, open-label, 2-arm study designed to evaluate whether\ntreatment with daraxonrasib following completion of neoadjuvant and/or adjuvant chemotherapy\nimproves disease-free survival (DFS) compared to observation in patients with resected pancreatic\nductal adenocarcinoma (PDAC). Approximately 500 patients with R0/R1-resected PDAC who received a minimum of 4 months of neoadjuvant and/or adjuvant chemotherapy will be randomized in a 1:1 ratio to receive oral (PO) daraxonrasib 300 mg once daily (QD) or to standard of care observation. Study participation includes 4 periods: Pre-Screening (for determination of RAS mutation status; up to 120 days before randomization); Screening (28 days); Treatment or Observation (2 years); and Follow-up (disease assessment until documented recurrence in patients who remain disease-free after the Treatment or Observation period, survival monitoring every 6 months until death, withdrawal of consentfor further follow-up, loss to follow-up, or study termination). Crossover from standard of care observation (Arm B) to daraxonrasib (Arm A) is not allowed.",
+      "Full title": "Documented RAS mutation status by local laboratory or archival tissue, must be submitted for central testing of RAS during pre-screening.",
+      "Additional notes": "RAS (mutant or wild type)",
+      "Tissue Requirements": "Arm 1: Experimental: Oral tablets of daraxonrasib 300 mg once daily.\nArm 2: SOC Observation: Patients randomized to the comparator control arm will receive SOC observation.",
+      "Biomarker/unselected": "Inclusion Criteria:\n\n-At least 18 years old and has provided informed consent.\n-Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n-Histologically confirmed PDAC with successful (R0/R1) curative intent surgical resection and no evidence of recurrent or metastatic disease.\n-Must have received perioperative (neoadjuvant, adjuvant, or a combination of both) multi-agent chemotherapy.\n-Must have completed most recent treatment within the past 12 weeks.\n-Adequate organ function (bone marrow, liver, kidney, coagulation).\n-Documented RAS mutation status.\n-Able to take oral medications.\n\nExclusion Criteria:\n\n-Prior therapy with direct RAS-targeted therapy (eg. degraders and/or inhibitors).\n-Any conditions that may affect the ability to take or absorb study drug.\n-Major surgery within 28 days prior to randomization.\n-Patient is unable or unwilling to comply with protocol-required study visits or procedures.",
+      "Trial Intervention/Arms": null,
+      "Key Eligibility Criteria": "Site PI:\nDr. Erica Tsang\nerica.tsang@uhn.ca\n\nData coordinator:\nMeshanthini Rabindranath\nMeshanthini.Rabindranath@uhn.ca",
+      "Full Eligibility Criteria ": "NCT07252232",
+      "Contacts": "Not Recruiting",
+      "NCT number": null,
+      "Study Status": "Yes",
+      "Schema Image": "RAS-mutated PDAC (WT or mutant); R0/R1 resection completed. Minimum of 4 months of neoadjuvant/adjuvant chemotherapy; no evidence of recurrence.",
+      "Add to the PDF Community List (Yes/No)?": "erica.tsang@uhn.ca",
+      "Key criteria (for PDF)": null,
+      "PI contact (for PDF)": null
     }
   ],
   "Dropdown Menus": [
@@ -6315,6 +6317,16 @@
         "Trial Name": "Phase 1 of NDI-219216 in Patients with Advanced Solid Tumors with MSI-H/dMMR",
         "change": "modified",
         "timestamp": "2026-11-30T13:55:59"
+      },
+      {
+        "Trial Name": "Screening closed on 16Nov2026.  \n\nPhase 3 Study of Daraxonrasib and Daraxonrasib + GnP versus GnP as First-Line Therapy in Patients with Metastatic Pancreatic Adenocarcinoma",
+        "change": "added",
+        "timestamp": "2026-12-16T16:29:13"
+      },
+      {
+        "Trial Name": "This is a Phase 3, global, randomized, open-label, 2-arm study designed to evaluate whether\ntreatment with daraxonrasib following completion of neoadjuvant and/or adjuvant chemotherapy\nimproves disease-free survival (DFS) compared to observation in patients with resected pancreatic\nductal adenocarcinoma (PDAC). Approximately 500 patients with R0/R1-resected PDAC who received a minimum of 4 months of neoadjuvant and/or adjuvant chemotherapy will be randomized in a 1:1 ratio to receive oral (PO) daraxonrasib 300 mg once daily (QD) or to standard of care observation. Study participation includes 4 periods: Pre-Screening (for determination of RAS mutation status; up to 120 days before randomization); Screening (28 days); Treatment or Observation (2 years); and Follow-up (disease assessment until documented recurrence in patients who remain disease-free after the Treatment or Observation period, survival monitoring every 6 months until death, withdrawal of consentfor further follow-up, loss to follow-up, or study termination). Crossover from standard of care observation (Arm B) to daraxonrasib (Arm A) is not allowed.",
+        "change": "added",
+        "timestamp": "2026-12-16T16:29:13"
       }
     ],
     "CRC": [
