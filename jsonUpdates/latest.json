@@ -551,7 +551,7 @@
       "Biomarker/unselected": null,
       "Trial Intervention/Arms": "This is a single centre, single arm feasibility study of MR imaging for image guidance in patients with primary esophagogastric tumors.15 patients will be recruited in total, over the course of 2 years.\nParticipants will have one PET-MRI before RT. This will be scheduled the same day as planning CT and occur at TGH. They will have one MRI during treatment. They will have one final MRI scan post CRT +/- 5 days.",
       "Key Eligibility Criteria": "Eligibility criteria\nPatients 18 years or older\nDiagnosed with locally advanced esophageal cancer being considered for conventional RT >4 weeks\nAbility and willingness to provide written informed consent\nExclusion criteria\nContraindication for MR as per current institutional guidelines..\nContraindication for Gadolinium injection as per current institutional guidelines.\nInability to lie supine for at least 60 minutes.\nAny patient who is pregnant or breastfeeding.\nPacemaker or implanted defibrillator.",
-      "Full Eligibility Criteria ": null,
+      "Full Eligibility Criteria ": "Eligibility criteria\n• Patients 18 years or older\n• Diagnosed with locally advanced esophageal cancer being considered for conventional RT >4 weeks\n• Ability and willingness to provide written informed consent\nExclusion criteria\n• Contraindication for MRI\n• Contraindication for Gadolinium (i.e., inability to lie supine for at least 60 minutes)\n• Any patient who is pregnant or breastfeeding\n• Pacemaker or implanted defibrillator\n• Claustrophobia",
       "Contacts": "Site PI- Dr. Rebecca Wong, email- Rebecca.Wong@uhn.ca\nCRC- Rehab Chahin, email- Rehab.Chahin@uhn.ca",
       "NCT number": "NCT05796102",
       "Study status": "Active",
@@ -8394,6 +8394,11 @@
         "Trial Name": "GA.4 ",
         "change": "modified",
         "timestamp": "2026-12-15T16:47:45"
+      },
+      {
+        "Trial Name": "PET-MRI Esophagus",
+        "change": "modified",
+        "timestamp": "2026-12-16T10:01:09"
       }
     ],
     "pNET": [
