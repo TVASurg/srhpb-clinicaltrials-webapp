@@ -28,7 +28,7 @@
       "Trial Intervention/Arms": "A: Divarasib + Bevacizumab + FOLFOX \nB: Divarasib + Bevacizumab + FOLFIRI ",
       "Key Eligibility Criteria": "Inclusion criteria:\n2 cycles of chemo allowed. \nMeasurable disease (at least one target lesion) according to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v1.1)\nKRAS G12C biomarker.\nExclusion criteria:\nAny systemic anti-cancer treatment within 2 weeks or 5 half-lives (whichever is shorter) prior to start of study treatment.\nUncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures.\nClinically significant and active liver disease.\nHistory of malignancy other than CRC within 2 years prior to screening, with the exception of malignancies with a negligible risk of metastasis or death.",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
+      "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501\n\nData Coordinator:\nApril D'Souza - April.Dsouza@uhn.ca",
       "NCT number": "NCT04929223",
       "Study status": "Active",
       "Schema image": "NCT04929223.png",
@@ -82,7 +82,7 @@
       "Trial Intervention/Arms": "A: ONO-4578  20 mg + Nivolumab + Bevacizumab + FOLFOX\nB: ONO-4578 40 mg + Nivolumab + Bevacizumab + FOLFOX\nC: FOLFOX + Bevacizumab",
       "Key Eligibility Criteria": "Inclusion criteria:\nHistologically confirmed locally advanced or mCRC.\nNo prior systemic treatment for advanced local or mCRC.\nParticipants whose tumor is positive for PD-L1 expression as determined at a central laboratory, CPS > 1 (expected to be 40%).\nExclusion criteria:\nMSI-High or dMMR tumor.\nParticipants with BRAF V600E mutation.\nPrior treatment with an anti-PD-1, anti-PD-L1, anti-PD-L2, or anti-CTLA-4 antibody, or any other antibody or drug specifically targeting T-cell co-stimulation or immune checkpoint pathways.",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
+      "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501\n\nData Coordinator: Yalini Kathirkamanathan - Yalini.Kathirkamanathan@uhn.ca",
       "NCT number": "NCT06948448",
       "Study status": "Active",
       "Schema image": "NCT06948448.png",
@@ -118,7 +118,7 @@
       "Trial Intervention/Arms": "Only Cohort F is open at this time: Amivantamab (subcutaneous) + mFOLFOX6.",
       "Key Eligibility Criteria": "Inclusion:\n\n- Participants must be treatment-naïve for right-sided unresectable or metastatic CRC and be eligible for treatment with mFOLFOX6 according to local regulatory approvals and SoC guidelines.\n\n- ECOG 0 or 1\n\nExclusion:\n\n- Cohort F: Participant with identified mutation in KRAS, NRAS, BRAF V600, or PTEN, identified fusions in ALK, ROS-1, RET, and NTRK-1, ERBB2/HER2 amplification, or identified to have MSI-H status.",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501",
+      "Contacts": "Site PI:\nEric Chen\neric.chen@uhn.ca\n416-946-4501\n\nData Coordinator: Lila Shapiro - Lila.Shapiro@uhn.ca",
       "NCT number": "NCT05379595",
       "Study status": "Active",
       "Schema image": null,
@@ -226,7 +226,7 @@
       "Trial Intervention/Arms": "A: INCA33890 (PD1/TGFß) + BEV + FOLFOX\nB: BEV + FOLFOX",
       "Key Eligibility Criteria": ">12 monthsfrom completing\nadjuvant therapy to recurrence;\nMSI-H/BRAF V600E excluded",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Dr. Eric Chen; eric.chen@uhn.ca",
+      "Contacts": "Dr. Eric Chen; eric.chen@uhn.ca\n\nData Coordinator: Zeal Patel - Zeal.Patel@uhn.ca",
       "NCT number": "NCT07284849",
       "Study status": "Active",
       "Schema image": null,
@@ -244,7 +244,7 @@
       "Trial Intervention/Arms": "A: Telisotuzumab adizutecan 2.4 mg/kg\n+ panitumumab +5-FU\nB: Telisotuzumab adizutecan 2.0 mg/kg\n+ panitumumab +5-FU\nC: FOLFOX + panitumumab",
       "Key Eligibility Criteria": "No RAS/RAF mutation",
       "Full Eligibility Criteria ": null,
-      "Contacts": "Dr. Eric Chen; eric.chen@uhn.ca",
+      "Contacts": "Dr. Eric Chen; eric.chen@uhn.ca\n\nData Coordinator: Jonathan Wei - Jonathan.Wei@uhn.ca",
       "NCT number": "NCT06820463",
       "Study status": "Active",
       "Schema image": null,
@@ -7569,6 +7569,31 @@
         "Trial Name": "MK1084-012 (KANDLELIT-012)",
         "change": "modified",
         "timestamp": "2026-12-14T17:01:42"
+      },
+      {
+        "Trial Name": "WO42758 (INTRINSIC)",
+        "change": "modified",
+        "timestamp": "2026-12-17T12:09:12"
+      },
+      {
+        "Trial Name": "ONO-4578-10",
+        "change": "modified",
+        "timestamp": "2026-12-17T12:09:12"
+      },
+      {
+        "Trial Name": "61186372GIC2002 (OrigAMI-1)",
+        "change": "modified",
+        "timestamp": "2026-12-17T12:09:12"
+      },
+      {
+        "Trial Name": "INCA033890-303",
+        "change": "modified",
+        "timestamp": "2026-12-17T12:09:12"
+      },
+      {
+        "Trial Name": "M24-533",
+        "change": "modified",
+        "timestamp": "2026-12-17T12:09:12"
       }
     ],
     "GE": [
