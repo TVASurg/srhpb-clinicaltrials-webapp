@@ -795,6 +795,24 @@
       "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": " Laura.Dawson@uhn.ca"
+    },
+    {
+      "Disease Setting": "Any Line",
+      "Trial Name": "HBT Study",
+      "Full title": "Molecular Epidemiology of Hepatobiliary Tumors",
+      "Additional notes": "HBT establishes a clinical and biospecimen resource to support translational research and advance our understanding of hepatobiliary cancers, with the ultimate goal of informing future approaches to diagnosis, monitoring, and treatment.",
+      "Tissue Requirements": "Optional research biospecimen alongside clinical biospecimen collection.",
+      "Biomarker/unselected": null,
+      "Trial Intervention/Arms": "N/A",
+      "Key Eligibility Criteria": "- Age over 18 years.\n- Clinical or pathological diagnosis of HBTs. HBTs include Hepatocellular carcinoma (HCC) and, Biliary tumors( Cholangiocarcinoma - CCA and Gallbladder Cancer).\n- Able to provide informed consent.",
+      "Full Eligibility Criteria ": "- Age over 18 years.\n- Clinical or pathological diagnosis of HBTs. HBTs include Hepatocellular carcinoma (HCC) and, Biliary tumors( Cholangiocarcinoma - CCA and Gallbladder Cancer).\n- Able to provide informed consent.",
+      "Contacts": "Study PI: Eric Chen - Eric.Chen@uhn.ca\n\nCRC: Genna Coletta - Genna.Coletta@uhn.ca\nGiselle Caballero - Giselle.Caballero@uhn.ca\nStudy Manager: Roxana Bucur - Roxana.Bucur@uhn.ca",
+      "NCT number": null,
+      "Study status": "Active",
+      "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "Yes",
+      "Key criteria (for PDF)": "- Biomarker: Unselected (no biomarker requirement specified)\n- Trial Intervention/Arms:\nNon-therapeutic biospecimen collection study.\n- Optional research biospecimen collection alongside routine clinical biospecimen collection.\nNo investigational treatment.\n- Inclusion Criteria:\nAge >18 years.\nClinical or pathological diagnosis of hepatobiliary tumors (HBTs), including:\nHepatocellular carcinoma (HCC)\nCholangiocarcinoma (CCA)\nGallbladder cancer\nAble to provide informed consent.\n- Exclusion Criteria:\nNone specified in the information provided.",
+      "PI contact (for PDF)": "eric.chen@uhn.ca "
     }
   ],
   "CCA": [
@@ -959,6 +977,24 @@
       "Add to the PDF Community List (Yes/No)?": "No",
       "Key criteria (for PDF)": " Primary abdominal malignancies (e.g., pancreatic cancer, primary liver tumors)   Metastatic abdominal lesions (e.g., liver metastases, adrenal metastases, abdominal lymph node metastases)   Tumors located adjacent to dose-limiting organs at risk (OARs) where organ position changes between inhale and exhale breath-holds may create a dosimetry advantage",
       "PI contact (for PDF)": "Laura.Dawson@uhn.ca"
+    },
+    {
+      "Disease Setting": "Non-Therapeutic",
+      "Trial Name": "LeGresley",
+      "Full title": "LeGresley Biliary Registry",
+      "Additional notes": "The LeGresley Biliary Registry aims to improve understanding of biliary tract cancer (BTC) by collecting biological samples and clinical data to investigate genetic predisposition, tumour characteristics, risk factors, and trends contributing to BTC.",
+      "Tissue Requirements": "Blood, stool and bile collection. Tissue collection from Biopsy/Surgery (5 cores).",
+      "Biomarker/unselected": null,
+      "Trial Intervention/Arms": "Questionnaires, blood, stool, tissue and bile collection.",
+      "Key Eligibility Criteria": "Biomarker: Unselected (no biomarker requirement specified)\nTrial Intervention/Arms:\nNon-therapeutic registry; no investigational treatment.\nCollection of blood, stool, bile, and tissue samples (5 cores from biopsy/surgery), along with questionnaires.\nInclusion Criteria:\nAge >18 years.\nDiagnosis of biliary tract cancer, including intrahepatic, perihilar, or distal cholangiocarcinoma; gallbladder cancer; mixed histology tumors (e.g., BTC-HCC); or ampullary cancer.\nAble to provide informed consent.\nAble to complete questionnaires independently or with assistance.\nExclusion Criteria:\nAny condition that, in the investigator's judgment, may compromise patient safety or compliance with study procedures.",
+      "Full Eligibility Criteria ": "Inclusion Criteria \n-  Age over 18 years \n- Clinical, radiological, or pathological diagnosis of BTC including intrahepatic \ncholangiocarcinoma (iCCA), perihilar cholangiocarcinoma (pCCA), distal cholangiocarcinoma \n(dCCA) and gallbladder cancer (GBC); mixed histology tumors (eg BTC-HCC); ampullary \ncancers \n- Able to provide informed consent \n- Able to answer questionnaire(s) either independently or with the assistance of a family \nmember/friend \nExclusion Criteria \n- Any condition that would, in the Investigator’s judgment, contraindicate the patient’s \nparticipation in the clinical study due to safety concerns or compliance with clinical study \nprocedures ",
+      "Contacts": "Site PI: Robert Grant - Robert.Grant@uhn.ca\nCRC III: Erin Winter - Erin.Winter@uhn.ca \n",
+      "NCT number": null,
+      "Study status": "Active",
+      "Schema image": null,
+      "Add to the PDF Community List (Yes/No)?": "No",
+      "Key criteria (for PDF)": "Inclusion Criteria\n\nAge >18 years\nClinical, radiological, or pathological diagnosis of biliary tract cancer (BTC), including:\nIntrahepatic cholangiocarcinoma (iCCA)\nPerihilar cholangiocarcinoma (pCCA)\nDistal cholangiocarcinoma (dCCA)\nGallbladder cancer (GBC)\nMixed histology tumors (e.g., BTC-HCC)\nAmpullary cancer\nAble to provide informed consent\nAble to complete questionnaires independently or with assistance from a family member/friend\n\nExclusion Criteria\n\nAny condition that, in the investigator's judgment, would prevent safe participation or compliance with study procedures.",
+      "PI contact (for PDF)": "Robert.Grant@uhn.ca "
     }
   ],
   "PDAC": [
@@ -4800,6 +4836,11 @@
         "Trial Name": "CaboTx",
         "change": "modified",
         "timestamp": "2026-12-17T16:59:33"
+      },
+      {
+        "Trial Name": "HBT Study",
+        "change": "added",
+        "timestamp": "2026-12-21T12:19:18"
       }
     ],
     "Gastroesophageal": [
@@ -5604,6 +5645,11 @@
         "Trial Name": "D702NC00001 (ARTEMIDE-Biliary02)",
         "change": "modified",
         "timestamp": "2026-12-04T09:35:53"
+      },
+      {
+        "Trial Name": "LeGresley",
+        "change": "added",
+        "timestamp": "2026-12-21T12:19:18"
       }
     ],
     "Preactivation": [
